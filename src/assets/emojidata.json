@@ -76,7 +76,7 @@
     "name": "kissing face"
   },
   {
-    "codepoint": "263a fe0f",
+    "codepoint": "263a",
     "name": "smiling face"
   },
   {
@@ -304,7 +304,7 @@
     "name": "slightly frowning face"
   },
   {
-    "codepoint": "2639 fe0f",
+    "codepoint": "2639",
     "name": "frowning face"
   },
   {
@@ -420,7 +420,7 @@
     "name": "skull"
   },
   {
-    "codepoint": "2620 fe0f",
+    "codepoint": "2620",
     "name": "skull and crossbones"
   },
   {
@@ -544,7 +544,7 @@
     "name": "heart decoration"
   },
   {
-    "codepoint": "2763 fe0f",
+    "codepoint": "2763",
     "name": "heart exclamation"
   },
   {
@@ -560,7 +560,7 @@
     "name": "mending heart"
   },
   {
-    "codepoint": "2764 fe0f",
+    "codepoint": "2764",
     "name": "red heart"
   },
   {
@@ -620,7 +620,7 @@
     "name": "dashing away"
   },
   {
-    "codepoint": "1f573 fe0f",
+    "codepoint": "1f573",
     "name": "hole"
   },
   {
@@ -632,15 +632,15 @@
     "name": "speech balloon"
   },
   {
-    "codepoint": "1f441 fe0f 200d 1f5e8 fe0f",
+    "codepoint": "1f441 200d 1f5e8",
     "name": "eye in speech bubble"
   },
   {
-    "codepoint": "1f5e8 fe0f",
+    "codepoint": "1f5e8",
     "name": "left speech bubble"
   },
   {
-    "codepoint": "1f5ef fe0f",
+    "codepoint": "1f5ef",
     "name": "right anger bubble"
   },
   {
@@ -700,7 +700,7 @@
     "name": "raised back of hand: dark skin tone"
   },
   {
-    "codepoint": "1f590 fe0f",
+    "codepoint": "1f590",
     "name": "hand with fingers splayed"
   },
   {
@@ -940,7 +940,7 @@
     "name": "pinching hand: dark skin tone"
   },
   {
-    "codepoint": "270c fe0f",
+    "codepoint": "270c",
     "name": "victory hand"
   },
   {
@@ -1204,7 +1204,7 @@
     "name": "backhand index pointing down: dark skin tone"
   },
   {
-    "codepoint": "261d fe0f",
+    "codepoint": "261d",
     "name": "index pointing up"
   },
   {
@@ -1644,7 +1644,7 @@
     "name": "folded hands: dark skin tone"
   },
   {
-    "codepoint": "270d fe0f",
+    "codepoint": "270d",
     "name": "writing hand"
   },
   {
@@ -1892,7 +1892,7 @@
     "name": "eyes"
   },
   {
-    "codepoint": "1f441 fe0f",
+    "codepoint": "1f441",
     "name": "eye"
   },
   {
@@ -4524,7 +4524,7 @@
     "name": "woman police officer: dark skin tone"
   },
   {
-    "codepoint": "1f575 fe0f",
+    "codepoint": "1f575",
     "name": "detective"
   },
   {
@@ -6592,7 +6592,7 @@
     "name": "man dancing: dark skin tone"
   },
   {
-    "codepoint": "1f574 fe0f",
+    "codepoint": "1f574",
     "name": "person in suit levitating"
   },
   {
@@ -6614,6 +6614,54 @@
   {
     "codepoint": "1f574 1f3ff",
     "name": "person in suit levitating: dark skin tone"
+  },
+  {
+    "codepoint": "1f574 fe0f 200d 2640 fe0f",
+    "name": "woman in suit levitating"
+  },
+  {
+    "codepoint": "1f574 fe0f 200d 2642 fe0f",
+    "name": "man in suit levitating"
+  },
+  {
+    "codepoint": "1f574 1f3fb 200d 2640 fe0f",
+    "name": "woman in suit levitating: light skin tone"
+  },
+  {
+    "codepoint": "1f574 1f3fb 200d 2642 fe0f",
+    "name": "man in suit levitating: light skin tone"
+  },
+  {
+    "codepoint": "1f574 1f3fc 200d 2640 fe0f",
+    "name": "woman in suit levitating: medium-light skin tone"
+  },
+  {
+    "codepoint": "1f574 1f3fc 200d 2642 fe0f",
+    "name": "man in suit levitating: medium-light skin tone"
+  },
+  {
+    "codepoint": "1f574 1f3fd 200d 2640 fe0f",
+    "name": "woman in suit levitating: medium skin tone"
+  },
+  {
+    "codepoint": "1f574 1f3fd 200d 2642 fe0f",
+    "name": "man in suit levitating: medium skin tone"
+  },
+  {
+    "codepoint": "1f574 1f3fe 200d 2640 fe0f",
+    "name": "woman in suit levitating: medium-dark skin tone"
+  },
+  {
+    "codepoint": "1f574 1f3fe 200d 2642 fe0f",
+    "name": "man in suit levitating: medium-dark skin tone"
+  },
+  {
+    "codepoint": "1f574 1f3ff 200d 2640 fe0f",
+    "name": "woman in suit levitating: dark skin tone"
+  },
+  {
+    "codepoint": "1f574 1f3ff 200d 2642 fe0f",
+    "name": "man in suit levitating: dark skin tone"
   },
   {
     "codepoint": "1f46f",
@@ -6800,8 +6848,28 @@
     "name": "horse racing: dark skin tone"
   },
   {
-    "codepoint": "26f7 fe0f",
+    "codepoint": "26f7",
     "name": "skier"
+  },
+  {
+    "codepoint": "26f7 1f3fb",
+    "name": "skier: light skin tone"
+  },
+  {
+    "codepoint": "26f7 1f3fc",
+    "name": "skier: medium-light skin tone"
+  },
+  {
+    "codepoint": "26f7 1f3fd",
+    "name": "skier: medium skin tone"
+  },
+  {
+    "codepoint": "26f7 1f3fe",
+    "name": "skier: medium-dark skin tone"
+  },
+  {
+    "codepoint": "26f7 1f3ff",
+    "name": "skier: dark skin tone"
   },
   {
     "codepoint": "1f3c2",
@@ -6828,7 +6896,7 @@
     "name": "snowboarder: dark skin tone"
   },
   {
-    "codepoint": "1f3cc fe0f",
+    "codepoint": "1f3cc",
     "name": "person golfing"
   },
   {
@@ -7116,7 +7184,7 @@
     "name": "woman swimming: dark skin tone"
   },
   {
-    "codepoint": "26f9 fe0f",
+    "codepoint": "26f9",
     "name": "person bouncing ball"
   },
   {
@@ -7188,7 +7256,7 @@
     "name": "woman bouncing ball: dark skin tone"
   },
   {
-    "codepoint": "1f3cb fe0f",
+    "codepoint": "1f3cb",
     "name": "person lifting weights"
   },
   {
@@ -9156,6 +9224,30 @@
     "name": "family: man"
   },
   {
+    "codepoint": "1f468 200d 1f384",
+    "name": "man with christmas tree"
+  },
+  {
+    "codepoint": "1f468 1f3fb 200d 1f384",
+    "name": "man with christmas tree: light skin tone"
+  },
+  {
+    "codepoint": "1f468 1f3fc 200d 1f384",
+    "name": "man with christmas tree: medium-light skin tone"
+  },
+  {
+    "codepoint": "1f468 1f3fd 200d 1f384",
+    "name": "man with christmas tree: medium skin tone"
+  },
+  {
+    "codepoint": "1f468 1f3fe 200d 1f384",
+    "name": "man with christmas tree: medium-dark skin tone"
+  },
+  {
+    "codepoint": "1f468 1f3ff 200d 1f384",
+    "name": "man with christmas tree: dark skin tone"
+  },
+  {
     "codepoint": "1f469 200d 1f466",
     "name": "family: woman"
   },
@@ -9176,7 +9268,31 @@
     "name": "family: woman"
   },
   {
-    "codepoint": "1f5e3 fe0f",
+    "codepoint": "1f469 200d 1f384",
+    "name": "woman with christmas tree"
+  },
+  {
+    "codepoint": "1f469 1f3fb 200d 1f384",
+    "name": "woman with christmas tree: light skin tone"
+  },
+  {
+    "codepoint": "1f469 1f3fc 200d 1f384",
+    "name": "woman with christmas tree: medium-light skin tone"
+  },
+  {
+    "codepoint": "1f469 1f3fd 200d 1f384",
+    "name": "woman with christmas tree: medium skin tone"
+  },
+  {
+    "codepoint": "1f469 1f3fe 200d 1f384",
+    "name": "woman with christmas tree: medium-dark skin tone"
+  },
+  {
+    "codepoint": "1f469 1f3ff 200d 1f384",
+    "name": "woman with christmas tree: dark skin tone"
+  },
+  {
+    "codepoint": "1f5e3",
     "name": "speaking head"
   },
   {
@@ -9432,7 +9548,7 @@
     "name": "rabbit"
   },
   {
-    "codepoint": "1f43f fe0f",
+    "codepoint": "1f43f",
     "name": "chipmunk"
   },
   {
@@ -9520,7 +9636,7 @@
     "name": "penguin"
   },
   {
-    "codepoint": "1f54a fe0f",
+    "codepoint": "1f54a",
     "name": "dove"
   },
   {
@@ -9676,11 +9792,11 @@
     "name": "cockroach"
   },
   {
-    "codepoint": "1f577 fe0f",
+    "codepoint": "1f577",
     "name": "spider"
   },
   {
-    "codepoint": "1f578 fe0f",
+    "codepoint": "1f578",
     "name": "spider web"
   },
   {
@@ -9720,7 +9836,7 @@
     "name": "lotus"
   },
   {
-    "codepoint": "1f3f5 fe0f",
+    "codepoint": "1f3f5",
     "name": "rosette"
   },
   {
@@ -9780,7 +9896,7 @@
     "name": "herb"
   },
   {
-    "codepoint": "2618 fe0f",
+    "codepoint": "2618",
     "name": "shamrock"
   },
   {
@@ -9904,7 +10020,7 @@
     "name": "ear of corn"
   },
   {
-    "codepoint": "1f336 fe0f",
+    "codepoint": "1f336",
     "name": "hot pepper"
   },
   {
@@ -10312,7 +10428,7 @@
     "name": "chopsticks"
   },
   {
-    "codepoint": "1f37d fe0f",
+    "codepoint": "1f37d",
     "name": "fork and knife with plate"
   },
   {
@@ -10352,7 +10468,7 @@
     "name": "globe with meridians"
   },
   {
-    "codepoint": "1f5fa fe0f",
+    "codepoint": "1f5fa",
     "name": "world map"
   },
   {
@@ -10364,11 +10480,11 @@
     "name": "compass"
   },
   {
-    "codepoint": "1f3d4 fe0f",
+    "codepoint": "1f3d4",
     "name": "snow-capped mountain"
   },
   {
-    "codepoint": "26f0 fe0f",
+    "codepoint": "26f0",
     "name": "mountain"
   },
   {
@@ -10380,35 +10496,35 @@
     "name": "mount fuji"
   },
   {
-    "codepoint": "1f3d5 fe0f",
+    "codepoint": "1f3d5",
     "name": "camping"
   },
   {
-    "codepoint": "1f3d6 fe0f",
+    "codepoint": "1f3d6",
     "name": "beach with umbrella"
   },
   {
-    "codepoint": "1f3dc fe0f",
+    "codepoint": "1f3dc",
     "name": "desert"
   },
   {
-    "codepoint": "1f3dd fe0f",
+    "codepoint": "1f3dd",
     "name": "desert island"
   },
   {
-    "codepoint": "1f3de fe0f",
+    "codepoint": "1f3de",
     "name": "national park"
   },
   {
-    "codepoint": "1f3df fe0f",
+    "codepoint": "1f3df",
     "name": "stadium"
   },
   {
-    "codepoint": "1f3db fe0f",
+    "codepoint": "1f3db",
     "name": "classical building"
   },
   {
-    "codepoint": "1f3d7 fe0f",
+    "codepoint": "1f3d7",
     "name": "building construction"
   },
   {
@@ -10428,11 +10544,11 @@
     "name": "hut"
   },
   {
-    "codepoint": "1f3d8 fe0f",
+    "codepoint": "1f3d8",
     "name": "houses"
   },
   {
-    "codepoint": "1f3da fe0f",
+    "codepoint": "1f3da",
     "name": "derelict house"
   },
   {
@@ -10524,7 +10640,7 @@
     "name": "synagogue"
   },
   {
-    "codepoint": "26e9 fe0f",
+    "codepoint": "26e9",
     "name": "shinto shrine"
   },
   {
@@ -10548,7 +10664,7 @@
     "name": "night with stars"
   },
   {
-    "codepoint": "1f3d9 fe0f",
+    "codepoint": "1f3d9",
     "name": "cityscape"
   },
   {
@@ -10572,7 +10688,7 @@
     "name": "bridge at night"
   },
   {
-    "codepoint": "2668 fe0f",
+    "codepoint": "2668",
     "name": "hot springs"
   },
   {
@@ -10716,11 +10832,11 @@
     "name": "tractor"
   },
   {
-    "codepoint": "1f3ce fe0f",
+    "codepoint": "1f3ce",
     "name": "racing car"
   },
   {
-    "codepoint": "1f3cd fe0f",
+    "codepoint": "1f3cd",
     "name": "motorcycle"
   },
   {
@@ -10760,15 +10876,15 @@
     "name": "bus stop"
   },
   {
-    "codepoint": "1f6e3 fe0f",
+    "codepoint": "1f6e3",
     "name": "motorway"
   },
   {
-    "codepoint": "1f6e4 fe0f",
+    "codepoint": "1f6e4",
     "name": "railway track"
   },
   {
-    "codepoint": "1f6e2 fe0f",
+    "codepoint": "1f6e2",
     "name": "oil drum"
   },
   {
@@ -10820,15 +10936,15 @@
     "name": "speedboat"
   },
   {
-    "codepoint": "1f6f3 fe0f",
+    "codepoint": "1f6f3",
     "name": "passenger ship"
   },
   {
-    "codepoint": "26f4 fe0f",
+    "codepoint": "26f4",
     "name": "ferry"
   },
   {
-    "codepoint": "1f6e5 fe0f",
+    "codepoint": "1f6e5",
     "name": "motor boat"
   },
   {
@@ -10836,11 +10952,11 @@
     "name": "ship"
   },
   {
-    "codepoint": "2708 fe0f",
+    "codepoint": "2708",
     "name": "airplane"
   },
   {
-    "codepoint": "1f6e9 fe0f",
+    "codepoint": "1f6e9",
     "name": "small airplane"
   },
   {
@@ -10876,7 +10992,7 @@
     "name": "aerial tramway"
   },
   {
-    "codepoint": "1f6f0 fe0f",
+    "codepoint": "1f6f0",
     "name": "satellite"
   },
   {
@@ -10888,7 +11004,7 @@
     "name": "flying saucer"
   },
   {
-    "codepoint": "1f6ce fe0f",
+    "codepoint": "1f6ce",
     "name": "bellhop bell"
   },
   {
@@ -10912,15 +11028,15 @@
     "name": "alarm clock"
   },
   {
-    "codepoint": "23f1 fe0f",
+    "codepoint": "23f1",
     "name": "stopwatch"
   },
   {
-    "codepoint": "23f2 fe0f",
+    "codepoint": "23f2",
     "name": "timer clock"
   },
   {
-    "codepoint": "1f570 fe0f",
+    "codepoint": "1f570",
     "name": "mantelpiece clock"
   },
   {
@@ -11068,11 +11184,11 @@
     "name": "last quarter moon face"
   },
   {
-    "codepoint": "1f321 fe0f",
+    "codepoint": "1f321",
     "name": "thermometer"
   },
   {
-    "codepoint": "2600 fe0f",
+    "codepoint": "2600",
     "name": "sun"
   },
   {
@@ -11104,7 +11220,7 @@
     "name": "milky way"
   },
   {
-    "codepoint": "2601 fe0f",
+    "codepoint": "2601",
     "name": "cloud"
   },
   {
@@ -11112,43 +11228,43 @@
     "name": "sun behind cloud"
   },
   {
-    "codepoint": "26c8 fe0f",
+    "codepoint": "26c8",
     "name": "cloud with lightning and rain"
   },
   {
-    "codepoint": "1f324 fe0f",
+    "codepoint": "1f324",
     "name": "sun behind small cloud"
   },
   {
-    "codepoint": "1f325 fe0f",
+    "codepoint": "1f325",
     "name": "sun behind large cloud"
   },
   {
-    "codepoint": "1f326 fe0f",
+    "codepoint": "1f326",
     "name": "sun behind rain cloud"
   },
   {
-    "codepoint": "1f327 fe0f",
+    "codepoint": "1f327",
     "name": "cloud with rain"
   },
   {
-    "codepoint": "1f328 fe0f",
+    "codepoint": "1f328",
     "name": "cloud with snow"
   },
   {
-    "codepoint": "1f329 fe0f",
+    "codepoint": "1f329",
     "name": "cloud with lightning"
   },
   {
-    "codepoint": "1f32a fe0f",
+    "codepoint": "1f32a",
     "name": "tornado"
   },
   {
-    "codepoint": "1f32b fe0f",
+    "codepoint": "1f32b",
     "name": "fog"
   },
   {
-    "codepoint": "1f32c fe0f",
+    "codepoint": "1f32c",
     "name": "wind face"
   },
   {
@@ -11164,7 +11280,7 @@
     "name": "closed umbrella"
   },
   {
-    "codepoint": "2602 fe0f",
+    "codepoint": "2602",
     "name": "umbrella"
   },
   {
@@ -11172,7 +11288,7 @@
     "name": "umbrella with rain drops"
   },
   {
-    "codepoint": "26f1 fe0f",
+    "codepoint": "26f1",
     "name": "umbrella on ground"
   },
   {
@@ -11180,11 +11296,11 @@
     "name": "high voltage"
   },
   {
-    "codepoint": "2744 fe0f",
+    "codepoint": "2744",
     "name": "snowflake"
   },
   {
-    "codepoint": "2603 fe0f",
+    "codepoint": "2603",
     "name": "snowman"
   },
   {
@@ -11192,7 +11308,7 @@
     "name": "snowman without snow"
   },
   {
-    "codepoint": "2604 fe0f",
+    "codepoint": "2604",
     "name": "comet"
   },
   {
@@ -11280,11 +11396,11 @@
     "name": "wrapped gift"
   },
   {
-    "codepoint": "1f397 fe0f",
+    "codepoint": "1f397",
     "name": "reminder ribbon"
   },
   {
-    "codepoint": "1f39f fe0f",
+    "codepoint": "1f39f",
     "name": "admission tickets"
   },
   {
@@ -11292,7 +11408,7 @@
     "name": "ticket"
   },
   {
-    "codepoint": "1f396 fe0f",
+    "codepoint": "1f396",
     "name": "military medal"
   },
   {
@@ -11396,7 +11512,7 @@
     "name": "flag in hole"
   },
   {
-    "codepoint": "26f8 fe0f",
+    "codepoint": "26f8",
     "name": "ice skate"
   },
   {
@@ -11460,7 +11576,7 @@
     "name": "video game"
   },
   {
-    "codepoint": "1f579 fe0f",
+    "codepoint": "1f579",
     "name": "joystick"
   },
   {
@@ -11492,23 +11608,23 @@
     "name": "nesting dolls"
   },
   {
-    "codepoint": "2660 fe0f",
+    "codepoint": "2660",
     "name": "spade suit"
   },
   {
-    "codepoint": "2665 fe0f",
+    "codepoint": "2665",
     "name": "heart suit"
   },
   {
-    "codepoint": "2666 fe0f",
+    "codepoint": "2666",
     "name": "diamond suit"
   },
   {
-    "codepoint": "2663 fe0f",
+    "codepoint": "2663",
     "name": "club suit"
   },
   {
-    "codepoint": "265f fe0f",
+    "codepoint": "265f",
     "name": "chess pawn"
   },
   {
@@ -11528,7 +11644,7 @@
     "name": "performing arts"
   },
   {
-    "codepoint": "1f5bc fe0f",
+    "codepoint": "1f5bc",
     "name": "framed picture"
   },
   {
@@ -11556,7 +11672,7 @@
     "name": "glasses"
   },
   {
-    "codepoint": "1f576 fe0f",
+    "codepoint": "1f576",
     "name": "sunglasses"
   },
   {
@@ -11644,7 +11760,7 @@
     "name": "clutch bag"
   },
   {
-    "codepoint": "1f6cd fe0f",
+    "codepoint": "1f6cd",
     "name": "shopping bags"
   },
   {
@@ -11712,7 +11828,7 @@
     "name": "military helmet"
   },
   {
-    "codepoint": "26d1 fe0f",
+    "codepoint": "26d1",
     "name": "rescue worker’s helmet"
   },
   {
@@ -11780,15 +11896,15 @@
     "name": "musical notes"
   },
   {
-    "codepoint": "1f399 fe0f",
+    "codepoint": "1f399",
     "name": "studio microphone"
   },
   {
-    "codepoint": "1f39a fe0f",
+    "codepoint": "1f39a",
     "name": "level slider"
   },
   {
-    "codepoint": "1f39b fe0f",
+    "codepoint": "1f39b",
     "name": "control knobs"
   },
   {
@@ -11848,7 +11964,7 @@
     "name": "mobile phone with arrow"
   },
   {
-    "codepoint": "260e fe0f",
+    "codepoint": "260e",
     "name": "telephone"
   },
   {
@@ -11880,23 +11996,23 @@
     "name": "laptop"
   },
   {
-    "codepoint": "1f5a5 fe0f",
+    "codepoint": "1f5a5",
     "name": "desktop computer"
   },
   {
-    "codepoint": "1f5a8 fe0f",
+    "codepoint": "1f5a8",
     "name": "printer"
   },
   {
-    "codepoint": "2328 fe0f",
+    "codepoint": "2328",
     "name": "keyboard"
   },
   {
-    "codepoint": "1f5b1 fe0f",
+    "codepoint": "1f5b1",
     "name": "computer mouse"
   },
   {
-    "codepoint": "1f5b2 fe0f",
+    "codepoint": "1f5b2",
     "name": "trackball"
   },
   {
@@ -11924,11 +12040,11 @@
     "name": "movie camera"
   },
   {
-    "codepoint": "1f39e fe0f",
+    "codepoint": "1f39e",
     "name": "film frames"
   },
   {
-    "codepoint": "1f4fd fe0f",
+    "codepoint": "1f4fd",
     "name": "film projector"
   },
   {
@@ -11964,7 +12080,7 @@
     "name": "magnifying glass tilted right"
   },
   {
-    "codepoint": "1f56f fe0f",
+    "codepoint": "1f56f",
     "name": "candle"
   },
   {
@@ -12036,7 +12152,7 @@
     "name": "newspaper"
   },
   {
-    "codepoint": "1f5de fe0f",
+    "codepoint": "1f5de",
     "name": "rolled-up newspaper"
   },
   {
@@ -12048,7 +12164,7 @@
     "name": "bookmark"
   },
   {
-    "codepoint": "1f3f7 fe0f",
+    "codepoint": "1f3f7",
     "name": "label"
   },
   {
@@ -12092,7 +12208,7 @@
     "name": "chart increasing with yen"
   },
   {
-    "codepoint": "2709 fe0f",
+    "codepoint": "2709",
     "name": "envelope"
   },
   {
@@ -12140,31 +12256,31 @@
     "name": "postbox"
   },
   {
-    "codepoint": "1f5f3 fe0f",
+    "codepoint": "1f5f3",
     "name": "ballot box with ballot"
   },
   {
-    "codepoint": "270f fe0f",
+    "codepoint": "270f",
     "name": "pencil"
   },
   {
-    "codepoint": "2712 fe0f",
+    "codepoint": "2712",
     "name": "black nib"
   },
   {
-    "codepoint": "1f58b fe0f",
+    "codepoint": "1f58b",
     "name": "fountain pen"
   },
   {
-    "codepoint": "1f58a fe0f",
+    "codepoint": "1f58a",
     "name": "pen"
   },
   {
-    "codepoint": "1f58c fe0f",
+    "codepoint": "1f58c",
     "name": "paintbrush"
   },
   {
-    "codepoint": "1f58d fe0f",
+    "codepoint": "1f58d",
     "name": "crayon"
   },
   {
@@ -12184,7 +12300,7 @@
     "name": "open file folder"
   },
   {
-    "codepoint": "1f5c2 fe0f",
+    "codepoint": "1f5c2",
     "name": "card index dividers"
   },
   {
@@ -12196,11 +12312,11 @@
     "name": "tear-off calendar"
   },
   {
-    "codepoint": "1f5d2 fe0f",
+    "codepoint": "1f5d2",
     "name": "spiral notepad"
   },
   {
-    "codepoint": "1f5d3 fe0f",
+    "codepoint": "1f5d3",
     "name": "spiral calendar"
   },
   {
@@ -12236,7 +12352,7 @@
     "name": "paperclip"
   },
   {
-    "codepoint": "1f587 fe0f",
+    "codepoint": "1f587",
     "name": "linked paperclips"
   },
   {
@@ -12248,19 +12364,19 @@
     "name": "triangular ruler"
   },
   {
-    "codepoint": "2702 fe0f",
+    "codepoint": "2702",
     "name": "scissors"
   },
   {
-    "codepoint": "1f5c3 fe0f",
+    "codepoint": "1f5c3",
     "name": "card file box"
   },
   {
-    "codepoint": "1f5c4 fe0f",
+    "codepoint": "1f5c4",
     "name": "file cabinet"
   },
   {
-    "codepoint": "1f5d1 fe0f",
+    "codepoint": "1f5d1",
     "name": "wastebasket"
   },
   {
@@ -12284,7 +12400,7 @@
     "name": "key"
   },
   {
-    "codepoint": "1f5dd fe0f",
+    "codepoint": "1f5dd",
     "name": "old key"
   },
   {
@@ -12296,23 +12412,23 @@
     "name": "axe"
   },
   {
-    "codepoint": "26cf fe0f",
+    "codepoint": "26cf",
     "name": "pick"
   },
   {
-    "codepoint": "2692 fe0f",
+    "codepoint": "2692",
     "name": "hammer and pick"
   },
   {
-    "codepoint": "1f6e0 fe0f",
+    "codepoint": "1f6e0",
     "name": "hammer and wrench"
   },
   {
-    "codepoint": "1f5e1 fe0f",
+    "codepoint": "1f5e1",
     "name": "dagger"
   },
   {
-    "codepoint": "2694 fe0f",
+    "codepoint": "2694",
     "name": "crossed swords"
   },
   {
@@ -12328,7 +12444,7 @@
     "name": "bow and arrow"
   },
   {
-    "codepoint": "1f6e1 fe0f",
+    "codepoint": "1f6e1",
     "name": "shield"
   },
   {
@@ -12348,15 +12464,15 @@
     "name": "nut and bolt"
   },
   {
-    "codepoint": "2699 fe0f",
+    "codepoint": "2699",
     "name": "gear"
   },
   {
-    "codepoint": "1f5dc fe0f",
+    "codepoint": "1f5dc",
     "name": "clamp"
   },
   {
-    "codepoint": "2696 fe0f",
+    "codepoint": "2696",
     "name": "balance scale"
   },
   {
@@ -12368,7 +12484,7 @@
     "name": "link"
   },
   {
-    "codepoint": "26d3 fe0f",
+    "codepoint": "26d3",
     "name": "chains"
   },
   {
@@ -12388,7 +12504,7 @@
     "name": "ladder"
   },
   {
-    "codepoint": "2697 fe0f",
+    "codepoint": "2697",
     "name": "alembic"
   },
   {
@@ -12460,11 +12576,11 @@
     "name": "window"
   },
   {
-    "codepoint": "1f6cf fe0f",
+    "codepoint": "1f6cf",
     "name": "bed"
   },
   {
-    "codepoint": "1f6cb fe0f",
+    "codepoint": "1f6cb",
     "name": "couch and lamp"
   },
   {
@@ -12548,7 +12664,7 @@
     "name": "cigarette"
   },
   {
-    "codepoint": "26b0 fe0f",
+    "codepoint": "26b0",
     "name": "coffin"
   },
   {
@@ -12556,7 +12672,7 @@
     "name": "headstone"
   },
   {
-    "codepoint": "26b1 fe0f",
+    "codepoint": "26b1",
     "name": "funeral urn"
   },
   {
@@ -12624,7 +12740,7 @@
     "name": "left luggage"
   },
   {
-    "codepoint": "26a0 fe0f",
+    "codepoint": "26a0",
     "name": "warning"
   },
   {
@@ -12668,67 +12784,67 @@
     "name": "no one under eighteen"
   },
   {
-    "codepoint": "2622 fe0f",
+    "codepoint": "2622",
     "name": "radioactive"
   },
   {
-    "codepoint": "2623 fe0f",
+    "codepoint": "2623",
     "name": "biohazard"
   },
   {
-    "codepoint": "2b06 fe0f",
+    "codepoint": "2b06",
     "name": "up arrow"
   },
   {
-    "codepoint": "2197 fe0f",
+    "codepoint": "2197",
     "name": "up-right arrow"
   },
   {
-    "codepoint": "27a1 fe0f",
+    "codepoint": "27a1",
     "name": "right arrow"
   },
   {
-    "codepoint": "2198 fe0f",
+    "codepoint": "2198",
     "name": "down-right arrow"
   },
   {
-    "codepoint": "2b07 fe0f",
+    "codepoint": "2b07",
     "name": "down arrow"
   },
   {
-    "codepoint": "2199 fe0f",
+    "codepoint": "2199",
     "name": "down-left arrow"
   },
   {
-    "codepoint": "2b05 fe0f",
+    "codepoint": "2b05",
     "name": "left arrow"
   },
   {
-    "codepoint": "2196 fe0f",
+    "codepoint": "2196",
     "name": "up-left arrow"
   },
   {
-    "codepoint": "2195 fe0f",
+    "codepoint": "2195",
     "name": "up-down arrow"
   },
   {
-    "codepoint": "2194 fe0f",
+    "codepoint": "2194",
     "name": "left-right arrow"
   },
   {
-    "codepoint": "21a9 fe0f",
+    "codepoint": "21a9",
     "name": "right arrow curving left"
   },
   {
-    "codepoint": "21aa fe0f",
+    "codepoint": "21aa",
     "name": "left arrow curving right"
   },
   {
-    "codepoint": "2934 fe0f",
+    "codepoint": "2934",
     "name": "right arrow curving up"
   },
   {
-    "codepoint": "2935 fe0f",
+    "codepoint": "2935",
     "name": "right arrow curving down"
   },
   {
@@ -12764,39 +12880,39 @@
     "name": "place of worship"
   },
   {
-    "codepoint": "269b fe0f",
+    "codepoint": "269b",
     "name": "atom symbol"
   },
   {
-    "codepoint": "1f549 fe0f",
+    "codepoint": "1f549",
     "name": "om"
   },
   {
-    "codepoint": "2721 fe0f",
+    "codepoint": "2721",
     "name": "star of david"
   },
   {
-    "codepoint": "2638 fe0f",
+    "codepoint": "2638",
     "name": "wheel of dharma"
   },
   {
-    "codepoint": "262f fe0f",
+    "codepoint": "262f",
     "name": "yin yang"
   },
   {
-    "codepoint": "271d fe0f",
+    "codepoint": "271d",
     "name": "latin cross"
   },
   {
-    "codepoint": "2626 fe0f",
+    "codepoint": "2626",
     "name": "orthodox cross"
   },
   {
-    "codepoint": "262a fe0f",
+    "codepoint": "262a",
     "name": "star and crescent"
   },
   {
-    "codepoint": "262e fe0f",
+    "codepoint": "262e",
     "name": "peace symbol"
   },
   {
@@ -12872,7 +12988,7 @@
     "name": "repeat single button"
   },
   {
-    "codepoint": "25b6 fe0f",
+    "codepoint": "25b6",
     "name": "play button"
   },
   {
@@ -12880,15 +12996,15 @@
     "name": "fast-forward button"
   },
   {
-    "codepoint": "23ed fe0f",
+    "codepoint": "23ed",
     "name": "next track button"
   },
   {
-    "codepoint": "23ef fe0f",
+    "codepoint": "23ef",
     "name": "play or pause button"
   },
   {
-    "codepoint": "25c0 fe0f",
+    "codepoint": "25c0",
     "name": "reverse button"
   },
   {
@@ -12896,7 +13012,7 @@
     "name": "fast reverse button"
   },
   {
-    "codepoint": "23ee fe0f",
+    "codepoint": "23ee",
     "name": "last track button"
   },
   {
@@ -12916,19 +13032,19 @@
     "name": "fast down button"
   },
   {
-    "codepoint": "23f8 fe0f",
+    "codepoint": "23f8",
     "name": "pause button"
   },
   {
-    "codepoint": "23f9 fe0f",
+    "codepoint": "23f9",
     "name": "stop button"
   },
   {
-    "codepoint": "23fa fe0f",
+    "codepoint": "23fa",
     "name": "record button"
   },
   {
-    "codepoint": "23cf fe0f",
+    "codepoint": "23cf",
     "name": "eject button"
   },
   {
@@ -12956,19 +13072,19 @@
     "name": "mobile phone off"
   },
   {
-    "codepoint": "2640 fe0f",
+    "codepoint": "2640",
     "name": "female sign"
   },
   {
-    "codepoint": "2642 fe0f",
+    "codepoint": "2642",
     "name": "male sign"
   },
   {
-    "codepoint": "26a7 fe0f",
+    "codepoint": "26a7",
     "name": "transgender symbol"
   },
   {
-    "codepoint": "2716 fe0f",
+    "codepoint": "2716",
     "name": "multiply"
   },
   {
@@ -12988,15 +13104,15 @@
     "name": "heavy equals sign"
   },
   {
-    "codepoint": "267e fe0f",
+    "codepoint": "267e",
     "name": "infinity"
   },
   {
-    "codepoint": "203c fe0f",
+    "codepoint": "203c",
     "name": "double exclamation mark"
   },
   {
-    "codepoint": "2049 fe0f",
+    "codepoint": "2049",
     "name": "exclamation question mark"
   },
   {
@@ -13016,7 +13132,7 @@
     "name": "red exclamation mark"
   },
   {
-    "codepoint": "3030 fe0f",
+    "codepoint": "3030",
     "name": "wavy dash"
   },
   {
@@ -13028,15 +13144,15 @@
     "name": "heavy dollar sign"
   },
   {
-    "codepoint": "2695 fe0f",
+    "codepoint": "2695",
     "name": "medical symbol"
   },
   {
-    "codepoint": "267b fe0f",
+    "codepoint": "267b",
     "name": "recycling symbol"
   },
   {
-    "codepoint": "269c fe0f",
+    "codepoint": "269c",
     "name": "fleur-de-lis"
   },
   {
@@ -13060,11 +13176,11 @@
     "name": "check mark button"
   },
   {
-    "codepoint": "2611 fe0f",
+    "codepoint": "2611",
     "name": "check box with check"
   },
   {
-    "codepoint": "2714 fe0f",
+    "codepoint": "2714",
     "name": "check mark"
   },
   {
@@ -13084,79 +13200,79 @@
     "name": "double curly loop"
   },
   {
-    "codepoint": "303d fe0f",
+    "codepoint": "303d",
     "name": "part alternation mark"
   },
   {
-    "codepoint": "2733 fe0f",
+    "codepoint": "2733",
     "name": "eight-spoked asterisk"
   },
   {
-    "codepoint": "2734 fe0f",
+    "codepoint": "2734",
     "name": "eight-pointed star"
   },
   {
-    "codepoint": "2747 fe0f",
+    "codepoint": "2747",
     "name": "sparkle"
   },
   {
-    "codepoint": "00a9 fe0f",
+    "codepoint": "a9",
     "name": "copyright"
   },
   {
-    "codepoint": "00ae fe0f",
+    "codepoint": "ae",
     "name": "registered"
   },
   {
-    "codepoint": "2122 fe0f",
+    "codepoint": "2122",
     "name": "trade mark"
   },
   {
-    "codepoint": "0023 fe0f 20e3",
+    "codepoint": "23 20e3",
     "name": "keycap: #"
   },
   {
-    "codepoint": "002a fe0f 20e3",
+    "codepoint": "2a 20e3",
     "name": "keycap: *"
   },
   {
-    "codepoint": "0030 fe0f 20e3",
+    "codepoint": "30 20e3",
     "name": "keycap: 0"
   },
   {
-    "codepoint": "0031 fe0f 20e3",
+    "codepoint": "31 20e3",
     "name": "keycap: 1"
   },
   {
-    "codepoint": "0032 fe0f 20e3",
+    "codepoint": "32 20e3",
     "name": "keycap: 2"
   },
   {
-    "codepoint": "0033 fe0f 20e3",
+    "codepoint": "33 20e3",
     "name": "keycap: 3"
   },
   {
-    "codepoint": "0034 fe0f 20e3",
+    "codepoint": "34 20e3",
     "name": "keycap: 4"
   },
   {
-    "codepoint": "0035 fe0f 20e3",
+    "codepoint": "35 20e3",
     "name": "keycap: 5"
   },
   {
-    "codepoint": "0036 fe0f 20e3",
+    "codepoint": "36 20e3",
     "name": "keycap: 6"
   },
   {
-    "codepoint": "0037 fe0f 20e3",
+    "codepoint": "37 20e3",
     "name": "keycap: 7"
   },
   {
-    "codepoint": "0038 fe0f 20e3",
+    "codepoint": "38 20e3",
     "name": "keycap: 8"
   },
   {
-    "codepoint": "0039 fe0f 20e3",
+    "codepoint": "39 20e3",
     "name": "keycap: 9"
   },
   {
@@ -13184,7 +13300,7 @@
     "name": "input latin letters"
   },
   {
-    "codepoint": "1f170 fe0f",
+    "codepoint": "1f170",
     "name": "a button (blood type)"
   },
   {
@@ -13192,7 +13308,7 @@
     "name": "ab button (blood type)"
   },
   {
-    "codepoint": "1f171 fe0f",
+    "codepoint": "1f171",
     "name": "b button (blood type)"
   },
   {
@@ -13208,7 +13324,7 @@
     "name": "free button"
   },
   {
-    "codepoint": "2139 fe0f",
+    "codepoint": "2139",
     "name": "information"
   },
   {
@@ -13216,7 +13332,7 @@
     "name": "id button"
   },
   {
-    "codepoint": "24c2 fe0f",
+    "codepoint": "24c2",
     "name": "circled m"
   },
   {
@@ -13228,7 +13344,7 @@
     "name": "ng button"
   },
   {
-    "codepoint": "1f17e fe0f",
+    "codepoint": "1f17e",
     "name": "o button (blood type)"
   },
   {
@@ -13236,7 +13352,7 @@
     "name": "ok button"
   },
   {
-    "codepoint": "1f17f fe0f",
+    "codepoint": "1f17f",
     "name": "p button"
   },
   {
@@ -13256,11 +13372,11 @@
     "name": "japanese “here” button"
   },
   {
-    "codepoint": "1f202 fe0f",
+    "codepoint": "1f202",
     "name": "japanese “service charge” button"
   },
   {
-    "codepoint": "1f237 fe0f",
+    "codepoint": "1f237",
     "name": "japanese “monthly amount” button"
   },
   {
@@ -13304,11 +13420,11 @@
     "name": "japanese “vacancy” button"
   },
   {
-    "codepoint": "3297 fe0f",
+    "codepoint": "3297",
     "name": "japanese “congratulations” button"
   },
   {
-    "codepoint": "3299 fe0f",
+    "codepoint": "3299",
     "name": "japanese “secret” button"
   },
   {
@@ -13392,11 +13508,11 @@
     "name": "white large square"
   },
   {
-    "codepoint": "25fc fe0f",
+    "codepoint": "25fc",
     "name": "black medium square"
   },
   {
-    "codepoint": "25fb fe0f",
+    "codepoint": "25fb",
     "name": "white medium square"
   },
   {
@@ -13408,11 +13524,11 @@
     "name": "white medium-small square"
   },
   {
-    "codepoint": "25aa fe0f",
+    "codepoint": "25aa",
     "name": "black small square"
   },
   {
-    "codepoint": "25ab fe0f",
+    "codepoint": "25ab",
     "name": "white small square"
   },
   {
@@ -13472,7 +13588,7 @@
     "name": "black flag"
   },
   {
-    "codepoint": "1f3f3 fe0f",
+    "codepoint": "1f3f3",
     "name": "white flag"
   },
   {
@@ -13486,6 +13602,370 @@
   {
     "codepoint": "1f3f4 200d 2620 fe0f",
     "name": "pirate flag"
+  },
+  {
+    "codepoint": "1f1e6",
+    "name": "regional indicator a"
+  },
+  {
+    "codepoint": "1f1e7",
+    "name": "regional indicator b"
+  },
+  {
+    "codepoint": "1f1e8",
+    "name": "regional indicator c"
+  },
+  {
+    "codepoint": "1f1e9",
+    "name": "regional indicator d"
+  },
+  {
+    "codepoint": "1f1ea",
+    "name": "regional indicator e"
+  },
+  {
+    "codepoint": "1f1eb",
+    "name": "regional indicator f"
+  },
+  {
+    "codepoint": "1f1ec",
+    "name": "regional indicator g"
+  },
+  {
+    "codepoint": "1f1ed",
+    "name": "regional indicator h"
+  },
+  {
+    "codepoint": "1f1ee",
+    "name": "regional indicator i"
+  },
+  {
+    "codepoint": "1f1ef",
+    "name": "regional indicator j"
+  },
+  {
+    "codepoint": "1f1f0",
+    "name": "regional indicator k"
+  },
+  {
+    "codepoint": "1f1f1",
+    "name": "regional indicator l"
+  },
+  {
+    "codepoint": "1f1f2",
+    "name": "regional indicator m"
+  },
+  {
+    "codepoint": "1f1f3",
+    "name": "regional indicator n"
+  },
+  {
+    "codepoint": "1f1f4",
+    "name": "regional indicator o"
+  },
+  {
+    "codepoint": "1f1f5",
+    "name": "regional indicator p"
+  },
+  {
+    "codepoint": "1f1f6",
+    "name": "regional indicator q"
+  },
+  {
+    "codepoint": "1f1f7",
+    "name": "regional indicator r"
+  },
+  {
+    "codepoint": "1f1f8",
+    "name": "regional indicator s"
+  },
+  {
+    "codepoint": "1f1f9",
+    "name": "regional indicator t"
+  },
+  {
+    "codepoint": "1f1fa",
+    "name": "regional indicator u"
+  },
+  {
+    "codepoint": "1f1fb",
+    "name": "regional indicator v"
+  },
+  {
+    "codepoint": "1f1fc",
+    "name": "regional indicator w"
+  },
+  {
+    "codepoint": "1f1fd",
+    "name": "regional indicator x"
+  },
+  {
+    "codepoint": "1f1fe",
+    "name": "regional indicator y"
+  },
+  {
+    "codepoint": "1f1ff",
+    "name": "regional indicator z"
+  },
+  {
+    "codepoint": "1f1e6 1f1e8",
+    "name": "flag: ascension island"
+  },
+  {
+    "codepoint": "1f1e6 1f1e9",
+    "name": "flag: andorra"
+  },
+  {
+    "codepoint": "1f1e6 1f1ea",
+    "name": "flag: united arab emirates"
+  },
+  {
+    "codepoint": "1f1e6 1f1eb",
+    "name": "flag: afghanistan"
+  },
+  {
+    "codepoint": "1f1e6 1f1ec",
+    "name": "flag: antigua & barbuda"
+  },
+  {
+    "codepoint": "1f1e6 1f1ee",
+    "name": "flag: anguilla"
+  },
+  {
+    "codepoint": "1f1e6 1f1f1",
+    "name": "flag: albania"
+  },
+  {
+    "codepoint": "1f1e6 1f1f2",
+    "name": "flag: armenia"
+  },
+  {
+    "codepoint": "1f1e6 1f1f4",
+    "name": "flag: angola"
+  },
+  {
+    "codepoint": "1f1e6 1f1f6",
+    "name": "flag: antarctica"
+  },
+  {
+    "codepoint": "1f1e6 1f1f7",
+    "name": "flag: argentina"
+  },
+  {
+    "codepoint": "1f1e6 1f1f8",
+    "name": "flag: american samoa"
+  },
+  {
+    "codepoint": "1f1e6 1f1f9",
+    "name": "flag: austria"
+  },
+  {
+    "codepoint": "1f1e6 1f1fa",
+    "name": "flag: australia"
+  },
+  {
+    "codepoint": "1f1e6 1f1fc",
+    "name": "flag: aruba"
+  },
+  {
+    "codepoint": "1f1e6 1f1fd",
+    "name": "flag: åland islands"
+  },
+  {
+    "codepoint": "1f1e6 1f1ff",
+    "name": "flag: azerbaijan"
+  },
+  {
+    "codepoint": "1f1e7 1f1e6",
+    "name": "flag: bosnia & herzegovina"
+  },
+  {
+    "codepoint": "1f1e7 1f1e7",
+    "name": "flag: barbados"
+  },
+  {
+    "codepoint": "1f1e7 1f1e9",
+    "name": "flag: bangladesh"
+  },
+  {
+    "codepoint": "1f1e7 1f1ea",
+    "name": "flag: belgium"
+  },
+  {
+    "codepoint": "1f1e7 1f1eb",
+    "name": "flag: burkina faso"
+  },
+  {
+    "codepoint": "1f1e7 1f1ec",
+    "name": "flag: bulgaria"
+  },
+  {
+    "codepoint": "1f1e7 1f1ed",
+    "name": "flag: bahrain"
+  },
+  {
+    "codepoint": "1f1e7 1f1ee",
+    "name": "flag: burundi"
+  },
+  {
+    "codepoint": "1f1e7 1f1ef",
+    "name": "flag: benin"
+  },
+  {
+    "codepoint": "1f1e7 1f1f1",
+    "name": "flag: st. barthélemy"
+  },
+  {
+    "codepoint": "1f1e7 1f1f2",
+    "name": "flag: bermuda"
+  },
+  {
+    "codepoint": "1f1e7 1f1f3",
+    "name": "flag: brunei"
+  },
+  {
+    "codepoint": "1f1e7 1f1f4",
+    "name": "flag: bolivia"
+  },
+  {
+    "codepoint": "1f1e7 1f1f6",
+    "name": "flag: caribbean netherlands"
+  },
+  {
+    "codepoint": "1f1e7 1f1f7",
+    "name": "flag: brazil"
+  },
+  {
+    "codepoint": "1f1e7 1f1f8",
+    "name": "flag: bahamas"
+  },
+  {
+    "codepoint": "1f1e7 1f1f9",
+    "name": "flag: bhutan"
+  },
+  {
+    "codepoint": "1f1e7 1f1fb",
+    "name": "flag: bouvet island"
+  },
+  {
+    "codepoint": "1f1e7 1f1fc",
+    "name": "flag: botswana"
+  },
+  {
+    "codepoint": "1f1e7 1f1fe",
+    "name": "flag: belarus"
+  },
+  {
+    "codepoint": "1f1e7 1f1ff",
+    "name": "flag: belize"
+  },
+  {
+    "codepoint": "1f1e8 1f1e6",
+    "name": "flag: canada"
+  },
+  {
+    "codepoint": "1f1e8 1f1e8",
+    "name": "flag: cocos (keeling) islands"
+  },
+  {
+    "codepoint": "1f1e8 1f1e9",
+    "name": "flag: congo - kinshasa"
+  },
+  {
+    "codepoint": "1f1e8 1f1eb",
+    "name": "flag: central african republic"
+  },
+  {
+    "codepoint": "1f1e8 1f1ec",
+    "name": "flag: congo - brazzaville"
+  },
+  {
+    "codepoint": "1f1e8 1f1ed",
+    "name": "flag: switzerland"
+  },
+  {
+    "codepoint": "1f1e8 1f1ee",
+    "name": "flag: côte d’ivoire"
+  },
+  {
+    "codepoint": "1f1e8 1f1f0",
+    "name": "flag: cook islands"
+  },
+  {
+    "codepoint": "1f1e8 1f1f1",
+    "name": "flag: chile"
+  },
+  {
+    "codepoint": "1f1e8 1f1f2",
+    "name": "flag: cameroon"
+  },
+  {
+    "codepoint": "1f1e8 1f1f3",
+    "name": "flag: china"
+  },
+  {
+    "codepoint": "1f1e8 1f1f4",
+    "name": "flag: colombia"
+  },
+  {
+    "codepoint": "1f1e8 1f1f5",
+    "name": "flag: clipperton island"
+  },
+  {
+    "codepoint": "1f1e8 1f1f7",
+    "name": "flag: costa rica"
+  },
+  {
+    "codepoint": "1f1e8 1f1fa",
+    "name": "flag: cuba"
+  },
+  {
+    "codepoint": "1f1e8 1f1fb",
+    "name": "flag: cape verde"
+  },
+  {
+    "codepoint": "1f1e8 1f1fc",
+    "name": "flag: curaçao"
+  },
+  {
+    "codepoint": "1f1e8 1f1fd",
+    "name": "flag: christmas island"
+  },
+  {
+    "codepoint": "1f1e8 1f1fe",
+    "name": "flag: cyprus"
+  },
+  {
+    "codepoint": "1f1e8 1f1ff",
+    "name": "flag: czechia"
+  },
+  {
+    "codepoint": "1f1e9 1f1ea",
+    "name": "flag: germany"
+  },
+  {
+    "codepoint": "1f1e9 1f1ec",
+    "name": "flag: diego garcia"
+  },
+  {
+    "codepoint": "1f1e9 1f1ef",
+    "name": "flag: djibouti"
+  },
+  {
+    "codepoint": "1f1e9 1f1f0",
+    "name": "flag: denmark"
+  },
+  {
+    "codepoint": "1f1e9 1f1f2",
+    "name": "flag: dominica"
+  },
+  {
+    "codepoint": "1f1e9 1f1f4",
+    "name": "flag: dominican republic"
+  },
+  {
+    "codepoint": "1f1e9 1f1ff",
+    "name": "flag: algeria"
   },
   {
     "codepoint": "1f1ea 1f1e6",
@@ -14258,5 +14738,21 @@
   {
     "codepoint": "1f1ff 1f1fc",
     "name": "flag: zimbabwe"
+  },
+  {
+    "codepoint": "1f3f4 e0067 e0062 e0065 e006e e0067 e007f",
+    "name": "flag: england"
+  },
+  {
+    "codepoint": "1f3f4 e0067 e0062 e0073 e0063 e0074 e007f",
+    "name": "flag: scotland"
+  },
+  {
+    "codepoint": "1f3f4 e0067 e0062 e0077 e006c e0073 e007f",
+    "name": "flag: wales"
+  },
+  {
+    "codepoint": "e50a",
+    "name": "shibuya 109"
   }
 ]
