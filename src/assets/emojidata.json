@@ -1541,83 +1541,83 @@
   },
   {
     "codepoint": "1faf1 1f3fb 200d 1faf2 1f3fc",
-    "name": "handshake: light skin tone"
+    "name": "handshake: light skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1faf1 1f3fb 200d 1faf2 1f3fd",
-    "name": "handshake: light skin tone"
+    "name": "handshake: light skin tone, medium skin tone"
   },
   {
     "codepoint": "1faf1 1f3fb 200d 1faf2 1f3fe",
-    "name": "handshake: light skin tone"
+    "name": "handshake: light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1faf1 1f3fb 200d 1faf2 1f3ff",
-    "name": "handshake: light skin tone"
+    "name": "handshake: light skin tone, dark skin tone"
   },
   {
     "codepoint": "1faf1 1f3fc 200d 1faf2 1f3fb",
-    "name": "handshake: medium-light skin tone"
+    "name": "handshake: medium-light skin tone, light skin tone"
   },
   {
     "codepoint": "1faf1 1f3fc 200d 1faf2 1f3fd",
-    "name": "handshake: medium-light skin tone"
+    "name": "handshake: medium-light skin tone, medium skin tone"
   },
   {
     "codepoint": "1faf1 1f3fc 200d 1faf2 1f3fe",
-    "name": "handshake: medium-light skin tone"
+    "name": "handshake: medium-light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1faf1 1f3fc 200d 1faf2 1f3ff",
-    "name": "handshake: medium-light skin tone"
+    "name": "handshake: medium-light skin tone, dark skin tone"
   },
   {
     "codepoint": "1faf1 1f3fd 200d 1faf2 1f3fb",
-    "name": "handshake: medium skin tone"
+    "name": "handshake: medium skin tone, light skin tone"
   },
   {
     "codepoint": "1faf1 1f3fd 200d 1faf2 1f3fc",
-    "name": "handshake: medium skin tone"
+    "name": "handshake: medium skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1faf1 1f3fd 200d 1faf2 1f3fe",
-    "name": "handshake: medium skin tone"
+    "name": "handshake: medium skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1faf1 1f3fd 200d 1faf2 1f3ff",
-    "name": "handshake: medium skin tone"
+    "name": "handshake: medium skin tone, dark skin tone"
   },
   {
     "codepoint": "1faf1 1f3fe 200d 1faf2 1f3fb",
-    "name": "handshake: medium-dark skin tone"
+    "name": "handshake: medium-dark skin tone, light skin tone"
   },
   {
     "codepoint": "1faf1 1f3fe 200d 1faf2 1f3fc",
-    "name": "handshake: medium-dark skin tone"
+    "name": "handshake: medium-dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1faf1 1f3fe 200d 1faf2 1f3fd",
-    "name": "handshake: medium-dark skin tone"
+    "name": "handshake: medium-dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1faf1 1f3fe 200d 1faf2 1f3ff",
-    "name": "handshake: medium-dark skin tone"
+    "name": "handshake: medium-dark skin tone, dark skin tone"
   },
   {
     "codepoint": "1faf1 1f3ff 200d 1faf2 1f3fb",
-    "name": "handshake: dark skin tone"
+    "name": "handshake: dark skin tone, light skin tone"
   },
   {
     "codepoint": "1faf1 1f3ff 200d 1faf2 1f3fc",
-    "name": "handshake: dark skin tone"
+    "name": "handshake: dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1faf1 1f3ff 200d 1faf2 1f3fd",
-    "name": "handshake: dark skin tone"
+    "name": "handshake: dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1faf1 1f3ff 200d 1faf2 1f3fe",
-    "name": "handshake: dark skin tone"
+    "name": "handshake: dark skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f64f",
@@ -2033,23 +2033,23 @@
   },
   {
     "codepoint": "1f471 1f3fb",
-    "name": "person: light skin tone"
+    "name": "person: light skin tone, blond hair"
   },
   {
     "codepoint": "1f471 1f3fc",
-    "name": "person: medium-light skin tone"
+    "name": "person: medium-light skin tone, blond hair"
   },
   {
     "codepoint": "1f471 1f3fd",
-    "name": "person: medium skin tone"
+    "name": "person: medium skin tone, blond hair"
   },
   {
     "codepoint": "1f471 1f3fe",
-    "name": "person: medium-dark skin tone"
+    "name": "person: medium-dark skin tone, blond hair"
   },
   {
     "codepoint": "1f471 1f3ff",
-    "name": "person: dark skin tone"
+    "name": "person: dark skin tone, blond hair"
   },
   {
     "codepoint": "1f468",
@@ -2081,23 +2081,23 @@
   },
   {
     "codepoint": "1f9d4 1f3fb",
-    "name": "person: light skin tone"
+    "name": "person: light skin tone, beard"
   },
   {
     "codepoint": "1f9d4 1f3fc",
-    "name": "person: medium-light skin tone"
+    "name": "person: medium-light skin tone, beard"
   },
   {
     "codepoint": "1f9d4 1f3fd",
-    "name": "person: medium skin tone"
+    "name": "person: medium skin tone, beard"
   },
   {
     "codepoint": "1f9d4 1f3fe",
-    "name": "person: medium-dark skin tone"
+    "name": "person: medium-dark skin tone, beard"
   },
   {
     "codepoint": "1f9d4 1f3ff",
-    "name": "person: dark skin tone"
+    "name": "person: dark skin tone, beard"
   },
   {
     "codepoint": "1f9d4 200d 2642 fe0f",
@@ -2105,23 +2105,23 @@
   },
   {
     "codepoint": "1f9d4 1f3fb 200d 2642 fe0f",
-    "name": "man: light skin tone"
+    "name": "man: light skin tone, beard"
   },
   {
     "codepoint": "1f9d4 1f3fc 200d 2642 fe0f",
-    "name": "man: medium-light skin tone"
+    "name": "man: medium-light skin tone, beard"
   },
   {
     "codepoint": "1f9d4 1f3fd 200d 2642 fe0f",
-    "name": "man: medium skin tone"
+    "name": "man: medium skin tone, beard"
   },
   {
     "codepoint": "1f9d4 1f3fe 200d 2642 fe0f",
-    "name": "man: medium-dark skin tone"
+    "name": "man: medium-dark skin tone, beard"
   },
   {
     "codepoint": "1f9d4 1f3ff 200d 2642 fe0f",
-    "name": "man: dark skin tone"
+    "name": "man: dark skin tone, beard"
   },
   {
     "codepoint": "1f9d4 200d 2640 fe0f",
@@ -2129,23 +2129,23 @@
   },
   {
     "codepoint": "1f9d4 1f3fb 200d 2640 fe0f",
-    "name": "woman: light skin tone"
+    "name": "woman: light skin tone, beard"
   },
   {
     "codepoint": "1f9d4 1f3fc 200d 2640 fe0f",
-    "name": "woman: medium-light skin tone"
+    "name": "woman: medium-light skin tone, beard"
   },
   {
     "codepoint": "1f9d4 1f3fd 200d 2640 fe0f",
-    "name": "woman: medium skin tone"
+    "name": "woman: medium skin tone, beard"
   },
   {
     "codepoint": "1f9d4 1f3fe 200d 2640 fe0f",
-    "name": "woman: medium-dark skin tone"
+    "name": "woman: medium-dark skin tone, beard"
   },
   {
     "codepoint": "1f9d4 1f3ff 200d 2640 fe0f",
-    "name": "woman: dark skin tone"
+    "name": "woman: dark skin tone, beard"
   },
   {
     "codepoint": "1f468 200d 1f9b0",
@@ -2153,23 +2153,23 @@
   },
   {
     "codepoint": "1f468 1f3fb 200d 1f9b0",
-    "name": "man: light skin tone"
+    "name": "man: light skin tone, red hair"
   },
   {
     "codepoint": "1f468 1f3fc 200d 1f9b0",
-    "name": "man: medium-light skin tone"
+    "name": "man: medium-light skin tone, red hair"
   },
   {
     "codepoint": "1f468 1f3fd 200d 1f9b0",
-    "name": "man: medium skin tone"
+    "name": "man: medium skin tone, red hair"
   },
   {
     "codepoint": "1f468 1f3fe 200d 1f9b0",
-    "name": "man: medium-dark skin tone"
+    "name": "man: medium-dark skin tone, red hair"
   },
   {
     "codepoint": "1f468 1f3ff 200d 1f9b0",
-    "name": "man: dark skin tone"
+    "name": "man: dark skin tone, red hair"
   },
   {
     "codepoint": "1f468 200d 1f9b1",
@@ -2177,23 +2177,23 @@
   },
   {
     "codepoint": "1f468 1f3fb 200d 1f9b1",
-    "name": "man: light skin tone"
+    "name": "man: light skin tone, curly hair"
   },
   {
     "codepoint": "1f468 1f3fc 200d 1f9b1",
-    "name": "man: medium-light skin tone"
+    "name": "man: medium-light skin tone, curly hair"
   },
   {
     "codepoint": "1f468 1f3fd 200d 1f9b1",
-    "name": "man: medium skin tone"
+    "name": "man: medium skin tone, curly hair"
   },
   {
     "codepoint": "1f468 1f3fe 200d 1f9b1",
-    "name": "man: medium-dark skin tone"
+    "name": "man: medium-dark skin tone, curly hair"
   },
   {
     "codepoint": "1f468 1f3ff 200d 1f9b1",
-    "name": "man: dark skin tone"
+    "name": "man: dark skin tone, curly hair"
   },
   {
     "codepoint": "1f468 200d 1f9b3",
@@ -2201,23 +2201,23 @@
   },
   {
     "codepoint": "1f468 1f3fb 200d 1f9b3",
-    "name": "man: light skin tone"
+    "name": "man: light skin tone, white hair"
   },
   {
     "codepoint": "1f468 1f3fc 200d 1f9b3",
-    "name": "man: medium-light skin tone"
+    "name": "man: medium-light skin tone, white hair"
   },
   {
     "codepoint": "1f468 1f3fd 200d 1f9b3",
-    "name": "man: medium skin tone"
+    "name": "man: medium skin tone, white hair"
   },
   {
     "codepoint": "1f468 1f3fe 200d 1f9b3",
-    "name": "man: medium-dark skin tone"
+    "name": "man: medium-dark skin tone, white hair"
   },
   {
     "codepoint": "1f468 1f3ff 200d 1f9b3",
-    "name": "man: dark skin tone"
+    "name": "man: dark skin tone, white hair"
   },
   {
     "codepoint": "1f468 200d 1f9b2",
@@ -2225,23 +2225,23 @@
   },
   {
     "codepoint": "1f468 1f3fb 200d 1f9b2",
-    "name": "man: light skin tone"
+    "name": "man: light skin tone, bald"
   },
   {
     "codepoint": "1f468 1f3fc 200d 1f9b2",
-    "name": "man: medium-light skin tone"
+    "name": "man: medium-light skin tone, bald"
   },
   {
     "codepoint": "1f468 1f3fd 200d 1f9b2",
-    "name": "man: medium skin tone"
+    "name": "man: medium skin tone, bald"
   },
   {
     "codepoint": "1f468 1f3fe 200d 1f9b2",
-    "name": "man: medium-dark skin tone"
+    "name": "man: medium-dark skin tone, bald"
   },
   {
     "codepoint": "1f468 1f3ff 200d 1f9b2",
-    "name": "man: dark skin tone"
+    "name": "man: dark skin tone, bald"
   },
   {
     "codepoint": "1f469",
@@ -2273,23 +2273,23 @@
   },
   {
     "codepoint": "1f469 1f3fb 200d 1f9b0",
-    "name": "woman: light skin tone"
+    "name": "woman: light skin tone, red hair"
   },
   {
     "codepoint": "1f469 1f3fc 200d 1f9b0",
-    "name": "woman: medium-light skin tone"
+    "name": "woman: medium-light skin tone, red hair"
   },
   {
     "codepoint": "1f469 1f3fd 200d 1f9b0",
-    "name": "woman: medium skin tone"
+    "name": "woman: medium skin tone, red hair"
   },
   {
     "codepoint": "1f469 1f3fe 200d 1f9b0",
-    "name": "woman: medium-dark skin tone"
+    "name": "woman: medium-dark skin tone, red hair"
   },
   {
     "codepoint": "1f469 1f3ff 200d 1f9b0",
-    "name": "woman: dark skin tone"
+    "name": "woman: dark skin tone, red hair"
   },
   {
     "codepoint": "1f9d1 200d 1f9b0",
@@ -2297,23 +2297,23 @@
   },
   {
     "codepoint": "1f9d1 1f3fb 200d 1f9b0",
-    "name": "person: light skin tone"
+    "name": "person: light skin tone, red hair"
   },
   {
     "codepoint": "1f9d1 1f3fc 200d 1f9b0",
-    "name": "person: medium-light skin tone"
+    "name": "person: medium-light skin tone, red hair"
   },
   {
     "codepoint": "1f9d1 1f3fd 200d 1f9b0",
-    "name": "person: medium skin tone"
+    "name": "person: medium skin tone, red hair"
   },
   {
     "codepoint": "1f9d1 1f3fe 200d 1f9b0",
-    "name": "person: medium-dark skin tone"
+    "name": "person: medium-dark skin tone, red hair"
   },
   {
     "codepoint": "1f9d1 1f3ff 200d 1f9b0",
-    "name": "person: dark skin tone"
+    "name": "person: dark skin tone, red hair"
   },
   {
     "codepoint": "1f469 200d 1f9b1",
@@ -2321,23 +2321,23 @@
   },
   {
     "codepoint": "1f469 1f3fb 200d 1f9b1",
-    "name": "woman: light skin tone"
+    "name": "woman: light skin tone, curly hair"
   },
   {
     "codepoint": "1f469 1f3fc 200d 1f9b1",
-    "name": "woman: medium-light skin tone"
+    "name": "woman: medium-light skin tone, curly hair"
   },
   {
     "codepoint": "1f469 1f3fd 200d 1f9b1",
-    "name": "woman: medium skin tone"
+    "name": "woman: medium skin tone, curly hair"
   },
   {
     "codepoint": "1f469 1f3fe 200d 1f9b1",
-    "name": "woman: medium-dark skin tone"
+    "name": "woman: medium-dark skin tone, curly hair"
   },
   {
     "codepoint": "1f469 1f3ff 200d 1f9b1",
-    "name": "woman: dark skin tone"
+    "name": "woman: dark skin tone, curly hair"
   },
   {
     "codepoint": "1f9d1 200d 1f9b1",
@@ -2345,23 +2345,23 @@
   },
   {
     "codepoint": "1f9d1 1f3fb 200d 1f9b1",
-    "name": "person: light skin tone"
+    "name": "person: light skin tone, curly hair"
   },
   {
     "codepoint": "1f9d1 1f3fc 200d 1f9b1",
-    "name": "person: medium-light skin tone"
+    "name": "person: medium-light skin tone, curly hair"
   },
   {
     "codepoint": "1f9d1 1f3fd 200d 1f9b1",
-    "name": "person: medium skin tone"
+    "name": "person: medium skin tone, curly hair"
   },
   {
     "codepoint": "1f9d1 1f3fe 200d 1f9b1",
-    "name": "person: medium-dark skin tone"
+    "name": "person: medium-dark skin tone, curly hair"
   },
   {
     "codepoint": "1f9d1 1f3ff 200d 1f9b1",
-    "name": "person: dark skin tone"
+    "name": "person: dark skin tone, curly hair"
   },
   {
     "codepoint": "1f469 200d 1f9b3",
@@ -2369,23 +2369,23 @@
   },
   {
     "codepoint": "1f469 1f3fb 200d 1f9b3",
-    "name": "woman: light skin tone"
+    "name": "woman: light skin tone, white hair"
   },
   {
     "codepoint": "1f469 1f3fc 200d 1f9b3",
-    "name": "woman: medium-light skin tone"
+    "name": "woman: medium-light skin tone, white hair"
   },
   {
     "codepoint": "1f469 1f3fd 200d 1f9b3",
-    "name": "woman: medium skin tone"
+    "name": "woman: medium skin tone, white hair"
   },
   {
     "codepoint": "1f469 1f3fe 200d 1f9b3",
-    "name": "woman: medium-dark skin tone"
+    "name": "woman: medium-dark skin tone, white hair"
   },
   {
     "codepoint": "1f469 1f3ff 200d 1f9b3",
-    "name": "woman: dark skin tone"
+    "name": "woman: dark skin tone, white hair"
   },
   {
     "codepoint": "1f9d1 200d 1f9b3",
@@ -2393,23 +2393,23 @@
   },
   {
     "codepoint": "1f9d1 1f3fb 200d 1f9b3",
-    "name": "person: light skin tone"
+    "name": "person: light skin tone, white hair"
   },
   {
     "codepoint": "1f9d1 1f3fc 200d 1f9b3",
-    "name": "person: medium-light skin tone"
+    "name": "person: medium-light skin tone, white hair"
   },
   {
     "codepoint": "1f9d1 1f3fd 200d 1f9b3",
-    "name": "person: medium skin tone"
+    "name": "person: medium skin tone, white hair"
   },
   {
     "codepoint": "1f9d1 1f3fe 200d 1f9b3",
-    "name": "person: medium-dark skin tone"
+    "name": "person: medium-dark skin tone, white hair"
   },
   {
     "codepoint": "1f9d1 1f3ff 200d 1f9b3",
-    "name": "person: dark skin tone"
+    "name": "person: dark skin tone, white hair"
   },
   {
     "codepoint": "1f469 200d 1f9b2",
@@ -2417,23 +2417,23 @@
   },
   {
     "codepoint": "1f469 1f3fb 200d 1f9b2",
-    "name": "woman: light skin tone"
+    "name": "woman: light skin tone, bald"
   },
   {
     "codepoint": "1f469 1f3fc 200d 1f9b2",
-    "name": "woman: medium-light skin tone"
+    "name": "woman: medium-light skin tone, bald"
   },
   {
     "codepoint": "1f469 1f3fd 200d 1f9b2",
-    "name": "woman: medium skin tone"
+    "name": "woman: medium skin tone, bald"
   },
   {
     "codepoint": "1f469 1f3fe 200d 1f9b2",
-    "name": "woman: medium-dark skin tone"
+    "name": "woman: medium-dark skin tone, bald"
   },
   {
     "codepoint": "1f469 1f3ff 200d 1f9b2",
-    "name": "woman: dark skin tone"
+    "name": "woman: dark skin tone, bald"
   },
   {
     "codepoint": "1f9d1 200d 1f9b2",
@@ -2441,23 +2441,23 @@
   },
   {
     "codepoint": "1f9d1 1f3fb 200d 1f9b2",
-    "name": "person: light skin tone"
+    "name": "person: light skin tone, bald"
   },
   {
     "codepoint": "1f9d1 1f3fc 200d 1f9b2",
-    "name": "person: medium-light skin tone"
+    "name": "person: medium-light skin tone, bald"
   },
   {
     "codepoint": "1f9d1 1f3fd 200d 1f9b2",
-    "name": "person: medium skin tone"
+    "name": "person: medium skin tone, bald"
   },
   {
     "codepoint": "1f9d1 1f3fe 200d 1f9b2",
-    "name": "person: medium-dark skin tone"
+    "name": "person: medium-dark skin tone, bald"
   },
   {
     "codepoint": "1f9d1 1f3ff 200d 1f9b2",
-    "name": "person: dark skin tone"
+    "name": "person: dark skin tone, bald"
   },
   {
     "codepoint": "1f471 200d 2640 fe0f",
@@ -2465,23 +2465,23 @@
   },
   {
     "codepoint": "1f471 1f3fb 200d 2640 fe0f",
-    "name": "woman: light skin tone"
+    "name": "woman: light skin tone, blond hair"
   },
   {
     "codepoint": "1f471 1f3fc 200d 2640 fe0f",
-    "name": "woman: medium-light skin tone"
+    "name": "woman: medium-light skin tone, blond hair"
   },
   {
     "codepoint": "1f471 1f3fd 200d 2640 fe0f",
-    "name": "woman: medium skin tone"
+    "name": "woman: medium skin tone, blond hair"
   },
   {
     "codepoint": "1f471 1f3fe 200d 2640 fe0f",
-    "name": "woman: medium-dark skin tone"
+    "name": "woman: medium-dark skin tone, blond hair"
   },
   {
     "codepoint": "1f471 1f3ff 200d 2640 fe0f",
-    "name": "woman: dark skin tone"
+    "name": "woman: dark skin tone, blond hair"
   },
   {
     "codepoint": "1f471 200d 2642 fe0f",
@@ -2489,23 +2489,23 @@
   },
   {
     "codepoint": "1f471 1f3fb 200d 2642 fe0f",
-    "name": "man: light skin tone"
+    "name": "man: light skin tone, blond hair"
   },
   {
     "codepoint": "1f471 1f3fc 200d 2642 fe0f",
-    "name": "man: medium-light skin tone"
+    "name": "man: medium-light skin tone, blond hair"
   },
   {
     "codepoint": "1f471 1f3fd 200d 2642 fe0f",
-    "name": "man: medium skin tone"
+    "name": "man: medium skin tone, blond hair"
   },
   {
     "codepoint": "1f471 1f3fe 200d 2642 fe0f",
-    "name": "man: medium-dark skin tone"
+    "name": "man: medium-dark skin tone, blond hair"
   },
   {
     "codepoint": "1f471 1f3ff 200d 2642 fe0f",
-    "name": "man: dark skin tone"
+    "name": "man: dark skin tone, blond hair"
   },
   {
     "codepoint": "1f9d3",
@@ -7901,23 +7901,23 @@
   },
   {
     "codepoint": "1f9d1 1f3fb 200d 1f91d 200d 1f9d1 1f3fc",
-    "name": "people holding hands: light skin tone"
+    "name": "people holding hands: light skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fb 200d 1f91d 200d 1f9d1 1f3fd",
-    "name": "people holding hands: light skin tone"
+    "name": "people holding hands: light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fb 200d 1f91d 200d 1f9d1 1f3fe",
-    "name": "people holding hands: light skin tone"
+    "name": "people holding hands: light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fb 200d 1f91d 200d 1f9d1 1f3ff",
-    "name": "people holding hands: light skin tone"
+    "name": "people holding hands: light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fc 200d 1f91d 200d 1f9d1 1f3fb",
-    "name": "people holding hands: medium-light skin tone"
+    "name": "people holding hands: medium-light skin tone, light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fc 200d 1f91d 200d 1f9d1 1f3fc",
@@ -7925,23 +7925,23 @@
   },
   {
     "codepoint": "1f9d1 1f3fc 200d 1f91d 200d 1f9d1 1f3fd",
-    "name": "people holding hands: medium-light skin tone"
+    "name": "people holding hands: medium-light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fc 200d 1f91d 200d 1f9d1 1f3fe",
-    "name": "people holding hands: medium-light skin tone"
+    "name": "people holding hands: medium-light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fc 200d 1f91d 200d 1f9d1 1f3ff",
-    "name": "people holding hands: medium-light skin tone"
+    "name": "people holding hands: medium-light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fd 200d 1f91d 200d 1f9d1 1f3fb",
-    "name": "people holding hands: medium skin tone"
+    "name": "people holding hands: medium skin tone, light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fd 200d 1f91d 200d 1f9d1 1f3fc",
-    "name": "people holding hands: medium skin tone"
+    "name": "people holding hands: medium skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fd 200d 1f91d 200d 1f9d1 1f3fd",
@@ -7949,23 +7949,23 @@
   },
   {
     "codepoint": "1f9d1 1f3fd 200d 1f91d 200d 1f9d1 1f3fe",
-    "name": "people holding hands: medium skin tone"
+    "name": "people holding hands: medium skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fd 200d 1f91d 200d 1f9d1 1f3ff",
-    "name": "people holding hands: medium skin tone"
+    "name": "people holding hands: medium skin tone, dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fe 200d 1f91d 200d 1f9d1 1f3fb",
-    "name": "people holding hands: medium-dark skin tone"
+    "name": "people holding hands: medium-dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fe 200d 1f91d 200d 1f9d1 1f3fc",
-    "name": "people holding hands: medium-dark skin tone"
+    "name": "people holding hands: medium-dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fe 200d 1f91d 200d 1f9d1 1f3fd",
-    "name": "people holding hands: medium-dark skin tone"
+    "name": "people holding hands: medium-dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fe 200d 1f91d 200d 1f9d1 1f3fe",
@@ -7973,23 +7973,23 @@
   },
   {
     "codepoint": "1f9d1 1f3fe 200d 1f91d 200d 1f9d1 1f3ff",
-    "name": "people holding hands: medium-dark skin tone"
+    "name": "people holding hands: medium-dark skin tone, dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3ff 200d 1f91d 200d 1f9d1 1f3fb",
-    "name": "people holding hands: dark skin tone"
+    "name": "people holding hands: dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3ff 200d 1f91d 200d 1f9d1 1f3fc",
-    "name": "people holding hands: dark skin tone"
+    "name": "people holding hands: dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3ff 200d 1f91d 200d 1f9d1 1f3fd",
-    "name": "people holding hands: dark skin tone"
+    "name": "people holding hands: dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f9d1 1f3ff 200d 1f91d 200d 1f9d1 1f3fe",
-    "name": "people holding hands: dark skin tone"
+    "name": "people holding hands: dark skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3ff 200d 1f91d 200d 1f9d1 1f3ff",
@@ -8005,23 +8005,23 @@
   },
   {
     "codepoint": "1f469 1f3fb 200d 1f91d 200d 1f469 1f3fc",
-    "name": "women holding hands: light skin tone"
+    "name": "women holding hands: light skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 1f91d 200d 1f469 1f3fd",
-    "name": "women holding hands: light skin tone"
+    "name": "women holding hands: light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 1f91d 200d 1f469 1f3fe",
-    "name": "women holding hands: light skin tone"
+    "name": "women holding hands: light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 1f91d 200d 1f469 1f3ff",
-    "name": "women holding hands: light skin tone"
+    "name": "women holding hands: light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 1f91d 200d 1f469 1f3fb",
-    "name": "women holding hands: medium-light skin tone"
+    "name": "women holding hands: medium-light skin tone, light skin tone"
   },
   {
     "codepoint": "1f46d 1f3fc",
@@ -8029,23 +8029,23 @@
   },
   {
     "codepoint": "1f469 1f3fc 200d 1f91d 200d 1f469 1f3fd",
-    "name": "women holding hands: medium-light skin tone"
+    "name": "women holding hands: medium-light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 1f91d 200d 1f469 1f3fe",
-    "name": "women holding hands: medium-light skin tone"
+    "name": "women holding hands: medium-light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 1f91d 200d 1f469 1f3ff",
-    "name": "women holding hands: medium-light skin tone"
+    "name": "women holding hands: medium-light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 1f91d 200d 1f469 1f3fb",
-    "name": "women holding hands: medium skin tone"
+    "name": "women holding hands: medium skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 1f91d 200d 1f469 1f3fc",
-    "name": "women holding hands: medium skin tone"
+    "name": "women holding hands: medium skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f46d 1f3fd",
@@ -8053,23 +8053,23 @@
   },
   {
     "codepoint": "1f469 1f3fd 200d 1f91d 200d 1f469 1f3fe",
-    "name": "women holding hands: medium skin tone"
+    "name": "women holding hands: medium skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 1f91d 200d 1f469 1f3ff",
-    "name": "women holding hands: medium skin tone"
+    "name": "women holding hands: medium skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 1f91d 200d 1f469 1f3fb",
-    "name": "women holding hands: medium-dark skin tone"
+    "name": "women holding hands: medium-dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 1f91d 200d 1f469 1f3fc",
-    "name": "women holding hands: medium-dark skin tone"
+    "name": "women holding hands: medium-dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 1f91d 200d 1f469 1f3fd",
-    "name": "women holding hands: medium-dark skin tone"
+    "name": "women holding hands: medium-dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f46d 1f3fe",
@@ -8077,23 +8077,23 @@
   },
   {
     "codepoint": "1f469 1f3fe 200d 1f91d 200d 1f469 1f3ff",
-    "name": "women holding hands: medium-dark skin tone"
+    "name": "women holding hands: medium-dark skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 1f91d 200d 1f469 1f3fb",
-    "name": "women holding hands: dark skin tone"
+    "name": "women holding hands: dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 1f91d 200d 1f469 1f3fc",
-    "name": "women holding hands: dark skin tone"
+    "name": "women holding hands: dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 1f91d 200d 1f469 1f3fd",
-    "name": "women holding hands: dark skin tone"
+    "name": "women holding hands: dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 1f91d 200d 1f469 1f3fe",
-    "name": "women holding hands: dark skin tone"
+    "name": "women holding hands: dark skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f46d 1f3ff",
@@ -8109,23 +8109,23 @@
   },
   {
     "codepoint": "1f469 1f3fb 200d 1f91d 200d 1f468 1f3fc",
-    "name": "woman and man holding hands: light skin tone"
+    "name": "woman and man holding hands: light skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 1f91d 200d 1f468 1f3fd",
-    "name": "woman and man holding hands: light skin tone"
+    "name": "woman and man holding hands: light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 1f91d 200d 1f468 1f3fe",
-    "name": "woman and man holding hands: light skin tone"
+    "name": "woman and man holding hands: light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 1f91d 200d 1f468 1f3ff",
-    "name": "woman and man holding hands: light skin tone"
+    "name": "woman and man holding hands: light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 1f91d 200d 1f468 1f3fb",
-    "name": "woman and man holding hands: medium-light skin tone"
+    "name": "woman and man holding hands: medium-light skin tone, light skin tone"
   },
   {
     "codepoint": "1f46b 1f3fc",
@@ -8133,23 +8133,23 @@
   },
   {
     "codepoint": "1f469 1f3fc 200d 1f91d 200d 1f468 1f3fd",
-    "name": "woman and man holding hands: medium-light skin tone"
+    "name": "woman and man holding hands: medium-light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 1f91d 200d 1f468 1f3fe",
-    "name": "woman and man holding hands: medium-light skin tone"
+    "name": "woman and man holding hands: medium-light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 1f91d 200d 1f468 1f3ff",
-    "name": "woman and man holding hands: medium-light skin tone"
+    "name": "woman and man holding hands: medium-light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 1f91d 200d 1f468 1f3fb",
-    "name": "woman and man holding hands: medium skin tone"
+    "name": "woman and man holding hands: medium skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 1f91d 200d 1f468 1f3fc",
-    "name": "woman and man holding hands: medium skin tone"
+    "name": "woman and man holding hands: medium skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f46b 1f3fd",
@@ -8157,23 +8157,23 @@
   },
   {
     "codepoint": "1f469 1f3fd 200d 1f91d 200d 1f468 1f3fe",
-    "name": "woman and man holding hands: medium skin tone"
+    "name": "woman and man holding hands: medium skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 1f91d 200d 1f468 1f3ff",
-    "name": "woman and man holding hands: medium skin tone"
+    "name": "woman and man holding hands: medium skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 1f91d 200d 1f468 1f3fb",
-    "name": "woman and man holding hands: medium-dark skin tone"
+    "name": "woman and man holding hands: medium-dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 1f91d 200d 1f468 1f3fc",
-    "name": "woman and man holding hands: medium-dark skin tone"
+    "name": "woman and man holding hands: medium-dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 1f91d 200d 1f468 1f3fd",
-    "name": "woman and man holding hands: medium-dark skin tone"
+    "name": "woman and man holding hands: medium-dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f46b 1f3fe",
@@ -8181,23 +8181,23 @@
   },
   {
     "codepoint": "1f469 1f3fe 200d 1f91d 200d 1f468 1f3ff",
-    "name": "woman and man holding hands: medium-dark skin tone"
+    "name": "woman and man holding hands: medium-dark skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 1f91d 200d 1f468 1f3fb",
-    "name": "woman and man holding hands: dark skin tone"
+    "name": "woman and man holding hands: dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 1f91d 200d 1f468 1f3fc",
-    "name": "woman and man holding hands: dark skin tone"
+    "name": "woman and man holding hands: dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 1f91d 200d 1f468 1f3fd",
-    "name": "woman and man holding hands: dark skin tone"
+    "name": "woman and man holding hands: dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 1f91d 200d 1f468 1f3fe",
-    "name": "woman and man holding hands: dark skin tone"
+    "name": "woman and man holding hands: dark skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f46b 1f3ff",
@@ -8213,23 +8213,23 @@
   },
   {
     "codepoint": "1f468 1f3fb 200d 1f91d 200d 1f468 1f3fc",
-    "name": "men holding hands: light skin tone"
+    "name": "men holding hands: light skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f468 1f3fb 200d 1f91d 200d 1f468 1f3fd",
-    "name": "men holding hands: light skin tone"
+    "name": "men holding hands: light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f468 1f3fb 200d 1f91d 200d 1f468 1f3fe",
-    "name": "men holding hands: light skin tone"
+    "name": "men holding hands: light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f468 1f3fb 200d 1f91d 200d 1f468 1f3ff",
-    "name": "men holding hands: light skin tone"
+    "name": "men holding hands: light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f468 1f3fc 200d 1f91d 200d 1f468 1f3fb",
-    "name": "men holding hands: medium-light skin tone"
+    "name": "men holding hands: medium-light skin tone, light skin tone"
   },
   {
     "codepoint": "1f46c 1f3fc",
@@ -8237,23 +8237,23 @@
   },
   {
     "codepoint": "1f468 1f3fc 200d 1f91d 200d 1f468 1f3fd",
-    "name": "men holding hands: medium-light skin tone"
+    "name": "men holding hands: medium-light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f468 1f3fc 200d 1f91d 200d 1f468 1f3fe",
-    "name": "men holding hands: medium-light skin tone"
+    "name": "men holding hands: medium-light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f468 1f3fc 200d 1f91d 200d 1f468 1f3ff",
-    "name": "men holding hands: medium-light skin tone"
+    "name": "men holding hands: medium-light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f468 1f3fd 200d 1f91d 200d 1f468 1f3fb",
-    "name": "men holding hands: medium skin tone"
+    "name": "men holding hands: medium skin tone, light skin tone"
   },
   {
     "codepoint": "1f468 1f3fd 200d 1f91d 200d 1f468 1f3fc",
-    "name": "men holding hands: medium skin tone"
+    "name": "men holding hands: medium skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f46c 1f3fd",
@@ -8261,23 +8261,23 @@
   },
   {
     "codepoint": "1f468 1f3fd 200d 1f91d 200d 1f468 1f3fe",
-    "name": "men holding hands: medium skin tone"
+    "name": "men holding hands: medium skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f468 1f3fd 200d 1f91d 200d 1f468 1f3ff",
-    "name": "men holding hands: medium skin tone"
+    "name": "men holding hands: medium skin tone, dark skin tone"
   },
   {
     "codepoint": "1f468 1f3fe 200d 1f91d 200d 1f468 1f3fb",
-    "name": "men holding hands: medium-dark skin tone"
+    "name": "men holding hands: medium-dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f468 1f3fe 200d 1f91d 200d 1f468 1f3fc",
-    "name": "men holding hands: medium-dark skin tone"
+    "name": "men holding hands: medium-dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f468 1f3fe 200d 1f91d 200d 1f468 1f3fd",
-    "name": "men holding hands: medium-dark skin tone"
+    "name": "men holding hands: medium-dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f46c 1f3fe",
@@ -8285,23 +8285,23 @@
   },
   {
     "codepoint": "1f468 1f3fe 200d 1f91d 200d 1f468 1f3ff",
-    "name": "men holding hands: medium-dark skin tone"
+    "name": "men holding hands: medium-dark skin tone, dark skin tone"
   },
   {
     "codepoint": "1f468 1f3ff 200d 1f91d 200d 1f468 1f3fb",
-    "name": "men holding hands: dark skin tone"
+    "name": "men holding hands: dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f468 1f3ff 200d 1f91d 200d 1f468 1f3fc",
-    "name": "men holding hands: dark skin tone"
+    "name": "men holding hands: dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f468 1f3ff 200d 1f91d 200d 1f468 1f3fd",
-    "name": "men holding hands: dark skin tone"
+    "name": "men holding hands: dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f468 1f3ff 200d 1f91d 200d 1f468 1f3fe",
-    "name": "men holding hands: dark skin tone"
+    "name": "men holding hands: dark skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f46c 1f3ff",
@@ -8333,395 +8333,395 @@
   },
   {
     "codepoint": "1f9d1 1f3fb 200d 2764 fe0f 200d 1f48b 200d 1f9d1 1f3fc",
-    "name": "kiss: person"
+    "name": "kiss: person, person, light skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fb 200d 2764 fe0f 200d 1f48b 200d 1f9d1 1f3fd",
-    "name": "kiss: person"
+    "name": "kiss: person, person, light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fb 200d 2764 fe0f 200d 1f48b 200d 1f9d1 1f3fe",
-    "name": "kiss: person"
+    "name": "kiss: person, person, light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fb 200d 2764 fe0f 200d 1f48b 200d 1f9d1 1f3ff",
-    "name": "kiss: person"
+    "name": "kiss: person, person, light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fc 200d 2764 fe0f 200d 1f48b 200d 1f9d1 1f3fb",
-    "name": "kiss: person"
+    "name": "kiss: person, person, medium-light skin tone, light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fc 200d 2764 fe0f 200d 1f48b 200d 1f9d1 1f3fd",
-    "name": "kiss: person"
+    "name": "kiss: person, person, medium-light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fc 200d 2764 fe0f 200d 1f48b 200d 1f9d1 1f3fe",
-    "name": "kiss: person"
+    "name": "kiss: person, person, medium-light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fc 200d 2764 fe0f 200d 1f48b 200d 1f9d1 1f3ff",
-    "name": "kiss: person"
+    "name": "kiss: person, person, medium-light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fd 200d 2764 fe0f 200d 1f48b 200d 1f9d1 1f3fb",
-    "name": "kiss: person"
+    "name": "kiss: person, person, medium skin tone, light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fd 200d 2764 fe0f 200d 1f48b 200d 1f9d1 1f3fc",
-    "name": "kiss: person"
+    "name": "kiss: person, person, medium skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fd 200d 2764 fe0f 200d 1f48b 200d 1f9d1 1f3fe",
-    "name": "kiss: person"
+    "name": "kiss: person, person, medium skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fd 200d 2764 fe0f 200d 1f48b 200d 1f9d1 1f3ff",
-    "name": "kiss: person"
+    "name": "kiss: person, person, medium skin tone, dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fe 200d 2764 fe0f 200d 1f48b 200d 1f9d1 1f3fb",
-    "name": "kiss: person"
+    "name": "kiss: person, person, medium-dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fe 200d 2764 fe0f 200d 1f48b 200d 1f9d1 1f3fc",
-    "name": "kiss: person"
+    "name": "kiss: person, person, medium-dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fe 200d 2764 fe0f 200d 1f48b 200d 1f9d1 1f3fd",
-    "name": "kiss: person"
+    "name": "kiss: person, person, medium-dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fe 200d 2764 fe0f 200d 1f48b 200d 1f9d1 1f3ff",
-    "name": "kiss: person"
+    "name": "kiss: person, person, medium-dark skin tone, dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3ff 200d 2764 fe0f 200d 1f48b 200d 1f9d1 1f3fb",
-    "name": "kiss: person"
+    "name": "kiss: person, person, dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3ff 200d 2764 fe0f 200d 1f48b 200d 1f9d1 1f3fc",
-    "name": "kiss: person"
+    "name": "kiss: person, person, dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3ff 200d 2764 fe0f 200d 1f48b 200d 1f9d1 1f3fd",
-    "name": "kiss: person"
+    "name": "kiss: person, person, dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f9d1 1f3ff 200d 2764 fe0f 200d 1f48b 200d 1f9d1 1f3fe",
-    "name": "kiss: person"
+    "name": "kiss: person, person, dark skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 200d 2764 fe0f 200d 1f48b 200d 1f468",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man"
   },
   {
     "codepoint": "1f469 1f3fb 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fb",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, light skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fc",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, light skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fd",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fe",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3ff",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fb",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, medium-light skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fc",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fd",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, medium-light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fe",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, medium-light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3ff",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, medium-light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fb",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, medium skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fc",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, medium skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fd",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fe",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, medium skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3ff",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, medium skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fb",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, medium-dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fc",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, medium-dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fd",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, medium-dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fe",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3ff",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, medium-dark skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fb",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fc",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fd",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fe",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, dark skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3ff",
-    "name": "kiss: woman"
+    "name": "kiss: woman, man, dark skin tone"
   },
   {
     "codepoint": "1f468 200d 2764 fe0f 200d 1f48b 200d 1f468",
-    "name": "kiss: man"
+    "name": "kiss: man, man"
   },
   {
     "codepoint": "1f468 1f3fb 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fb",
-    "name": "kiss: man"
+    "name": "kiss: man, man, light skin tone"
   },
   {
     "codepoint": "1f468 1f3fb 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fc",
-    "name": "kiss: man"
+    "name": "kiss: man, man, light skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f468 1f3fb 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fd",
-    "name": "kiss: man"
+    "name": "kiss: man, man, light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f468 1f3fb 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fe",
-    "name": "kiss: man"
+    "name": "kiss: man, man, light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f468 1f3fb 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3ff",
-    "name": "kiss: man"
+    "name": "kiss: man, man, light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f468 1f3fc 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fb",
-    "name": "kiss: man"
+    "name": "kiss: man, man, medium-light skin tone, light skin tone"
   },
   {
     "codepoint": "1f468 1f3fc 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fc",
-    "name": "kiss: man"
+    "name": "kiss: man, man, medium-light skin tone"
   },
   {
     "codepoint": "1f468 1f3fc 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fd",
-    "name": "kiss: man"
+    "name": "kiss: man, man, medium-light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f468 1f3fc 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fe",
-    "name": "kiss: man"
+    "name": "kiss: man, man, medium-light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f468 1f3fc 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3ff",
-    "name": "kiss: man"
+    "name": "kiss: man, man, medium-light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f468 1f3fd 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fb",
-    "name": "kiss: man"
+    "name": "kiss: man, man, medium skin tone, light skin tone"
   },
   {
     "codepoint": "1f468 1f3fd 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fc",
-    "name": "kiss: man"
+    "name": "kiss: man, man, medium skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f468 1f3fd 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fd",
-    "name": "kiss: man"
+    "name": "kiss: man, man, medium skin tone"
   },
   {
     "codepoint": "1f468 1f3fd 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fe",
-    "name": "kiss: man"
+    "name": "kiss: man, man, medium skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f468 1f3fd 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3ff",
-    "name": "kiss: man"
+    "name": "kiss: man, man, medium skin tone, dark skin tone"
   },
   {
     "codepoint": "1f468 1f3fe 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fb",
-    "name": "kiss: man"
+    "name": "kiss: man, man, medium-dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f468 1f3fe 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fc",
-    "name": "kiss: man"
+    "name": "kiss: man, man, medium-dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f468 1f3fe 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fd",
-    "name": "kiss: man"
+    "name": "kiss: man, man, medium-dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f468 1f3fe 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fe",
-    "name": "kiss: man"
+    "name": "kiss: man, man, medium-dark skin tone"
   },
   {
     "codepoint": "1f468 1f3fe 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3ff",
-    "name": "kiss: man"
+    "name": "kiss: man, man, medium-dark skin tone, dark skin tone"
   },
   {
     "codepoint": "1f468 1f3ff 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fb",
-    "name": "kiss: man"
+    "name": "kiss: man, man, dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f468 1f3ff 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fc",
-    "name": "kiss: man"
+    "name": "kiss: man, man, dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f468 1f3ff 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fd",
-    "name": "kiss: man"
+    "name": "kiss: man, man, dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f468 1f3ff 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3fe",
-    "name": "kiss: man"
+    "name": "kiss: man, man, dark skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f468 1f3ff 200d 2764 fe0f 200d 1f48b 200d 1f468 1f3ff",
-    "name": "kiss: man"
+    "name": "kiss: man, man, dark skin tone"
   },
   {
     "codepoint": "1f469 200d 2764 fe0f 200d 1f48b 200d 1f469",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman"
   },
   {
     "codepoint": "1f469 1f3fb 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3fb",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, light skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3fc",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, light skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3fd",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3fe",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3ff",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3fb",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, medium-light skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3fc",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3fd",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, medium-light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3fe",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, medium-light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3ff",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, medium-light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3fb",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, medium skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3fc",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, medium skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3fd",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3fe",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, medium skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3ff",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, medium skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3fb",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, medium-dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3fc",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, medium-dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3fd",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, medium-dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3fe",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3ff",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, medium-dark skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3fb",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3fc",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3fd",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3fe",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, dark skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 2764 fe0f 200d 1f48b 200d 1f469 1f3ff",
-    "name": "kiss: woman"
+    "name": "kiss: woman, woman, dark skin tone"
   },
   {
     "codepoint": "1f491",
@@ -8749,395 +8749,395 @@
   },
   {
     "codepoint": "1f9d1 1f3fb 200d 2764 fe0f 200d 1f9d1 1f3fc",
-    "name": "couple with heart: person"
+    "name": "couple with heart: person, person, light skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fb 200d 2764 fe0f 200d 1f9d1 1f3fd",
-    "name": "couple with heart: person"
+    "name": "couple with heart: person, person, light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fb 200d 2764 fe0f 200d 1f9d1 1f3fe",
-    "name": "couple with heart: person"
+    "name": "couple with heart: person, person, light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fb 200d 2764 fe0f 200d 1f9d1 1f3ff",
-    "name": "couple with heart: person"
+    "name": "couple with heart: person, person, light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fc 200d 2764 fe0f 200d 1f9d1 1f3fb",
-    "name": "couple with heart: person"
+    "name": "couple with heart: person, person, medium-light skin tone, light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fc 200d 2764 fe0f 200d 1f9d1 1f3fd",
-    "name": "couple with heart: person"
+    "name": "couple with heart: person, person, medium-light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fc 200d 2764 fe0f 200d 1f9d1 1f3fe",
-    "name": "couple with heart: person"
+    "name": "couple with heart: person, person, medium-light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fc 200d 2764 fe0f 200d 1f9d1 1f3ff",
-    "name": "couple with heart: person"
+    "name": "couple with heart: person, person, medium-light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fd 200d 2764 fe0f 200d 1f9d1 1f3fb",
-    "name": "couple with heart: person"
+    "name": "couple with heart: person, person, medium skin tone, light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fd 200d 2764 fe0f 200d 1f9d1 1f3fc",
-    "name": "couple with heart: person"
+    "name": "couple with heart: person, person, medium skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fd 200d 2764 fe0f 200d 1f9d1 1f3fe",
-    "name": "couple with heart: person"
+    "name": "couple with heart: person, person, medium skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fd 200d 2764 fe0f 200d 1f9d1 1f3ff",
-    "name": "couple with heart: person"
+    "name": "couple with heart: person, person, medium skin tone, dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fe 200d 2764 fe0f 200d 1f9d1 1f3fb",
-    "name": "couple with heart: person"
+    "name": "couple with heart: person, person, medium-dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fe 200d 2764 fe0f 200d 1f9d1 1f3fc",
-    "name": "couple with heart: person"
+    "name": "couple with heart: person, person, medium-dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fe 200d 2764 fe0f 200d 1f9d1 1f3fd",
-    "name": "couple with heart: person"
+    "name": "couple with heart: person, person, medium-dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f9d1 1f3fe 200d 2764 fe0f 200d 1f9d1 1f3ff",
-    "name": "couple with heart: person"
+    "name": "couple with heart: person, person, medium-dark skin tone, dark skin tone"
   },
   {
     "codepoint": "1f9d1 1f3ff 200d 2764 fe0f 200d 1f9d1 1f3fb",
-    "name": "couple with heart: person"
+    "name": "couple with heart: person, person, dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3ff 200d 2764 fe0f 200d 1f9d1 1f3fc",
-    "name": "couple with heart: person"
+    "name": "couple with heart: person, person, dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f9d1 1f3ff 200d 2764 fe0f 200d 1f9d1 1f3fd",
-    "name": "couple with heart: person"
+    "name": "couple with heart: person, person, dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f9d1 1f3ff 200d 2764 fe0f 200d 1f9d1 1f3fe",
-    "name": "couple with heart: person"
+    "name": "couple with heart: person, person, dark skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 200d 2764 fe0f 200d 1f468",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man"
   },
   {
     "codepoint": "1f469 1f3fb 200d 2764 fe0f 200d 1f468 1f3fb",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, light skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 2764 fe0f 200d 1f468 1f3fc",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, light skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 2764 fe0f 200d 1f468 1f3fd",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 2764 fe0f 200d 1f468 1f3fe",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 2764 fe0f 200d 1f468 1f3ff",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 2764 fe0f 200d 1f468 1f3fb",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, medium-light skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 2764 fe0f 200d 1f468 1f3fc",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 2764 fe0f 200d 1f468 1f3fd",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, medium-light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 2764 fe0f 200d 1f468 1f3fe",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, medium-light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 2764 fe0f 200d 1f468 1f3ff",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, medium-light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 2764 fe0f 200d 1f468 1f3fb",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, medium skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 2764 fe0f 200d 1f468 1f3fc",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, medium skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 2764 fe0f 200d 1f468 1f3fd",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 2764 fe0f 200d 1f468 1f3fe",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, medium skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 2764 fe0f 200d 1f468 1f3ff",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, medium skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 2764 fe0f 200d 1f468 1f3fb",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, medium-dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 2764 fe0f 200d 1f468 1f3fc",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, medium-dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 2764 fe0f 200d 1f468 1f3fd",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, medium-dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 2764 fe0f 200d 1f468 1f3fe",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 2764 fe0f 200d 1f468 1f3ff",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, medium-dark skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 2764 fe0f 200d 1f468 1f3fb",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 2764 fe0f 200d 1f468 1f3fc",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 2764 fe0f 200d 1f468 1f3fd",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 2764 fe0f 200d 1f468 1f3fe",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, dark skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 2764 fe0f 200d 1f468 1f3ff",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, man, dark skin tone"
   },
   {
     "codepoint": "1f468 200d 2764 fe0f 200d 1f468",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man"
   },
   {
     "codepoint": "1f468 1f3fb 200d 2764 fe0f 200d 1f468 1f3fb",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, light skin tone"
   },
   {
     "codepoint": "1f468 1f3fb 200d 2764 fe0f 200d 1f468 1f3fc",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, light skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f468 1f3fb 200d 2764 fe0f 200d 1f468 1f3fd",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f468 1f3fb 200d 2764 fe0f 200d 1f468 1f3fe",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f468 1f3fb 200d 2764 fe0f 200d 1f468 1f3ff",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f468 1f3fc 200d 2764 fe0f 200d 1f468 1f3fb",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, medium-light skin tone, light skin tone"
   },
   {
     "codepoint": "1f468 1f3fc 200d 2764 fe0f 200d 1f468 1f3fc",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, medium-light skin tone"
   },
   {
     "codepoint": "1f468 1f3fc 200d 2764 fe0f 200d 1f468 1f3fd",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, medium-light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f468 1f3fc 200d 2764 fe0f 200d 1f468 1f3fe",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, medium-light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f468 1f3fc 200d 2764 fe0f 200d 1f468 1f3ff",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, medium-light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f468 1f3fd 200d 2764 fe0f 200d 1f468 1f3fb",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, medium skin tone, light skin tone"
   },
   {
     "codepoint": "1f468 1f3fd 200d 2764 fe0f 200d 1f468 1f3fc",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, medium skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f468 1f3fd 200d 2764 fe0f 200d 1f468 1f3fd",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, medium skin tone"
   },
   {
     "codepoint": "1f468 1f3fd 200d 2764 fe0f 200d 1f468 1f3fe",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, medium skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f468 1f3fd 200d 2764 fe0f 200d 1f468 1f3ff",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, medium skin tone, dark skin tone"
   },
   {
     "codepoint": "1f468 1f3fe 200d 2764 fe0f 200d 1f468 1f3fb",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, medium-dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f468 1f3fe 200d 2764 fe0f 200d 1f468 1f3fc",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, medium-dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f468 1f3fe 200d 2764 fe0f 200d 1f468 1f3fd",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, medium-dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f468 1f3fe 200d 2764 fe0f 200d 1f468 1f3fe",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, medium-dark skin tone"
   },
   {
     "codepoint": "1f468 1f3fe 200d 2764 fe0f 200d 1f468 1f3ff",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, medium-dark skin tone, dark skin tone"
   },
   {
     "codepoint": "1f468 1f3ff 200d 2764 fe0f 200d 1f468 1f3fb",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f468 1f3ff 200d 2764 fe0f 200d 1f468 1f3fc",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f468 1f3ff 200d 2764 fe0f 200d 1f468 1f3fd",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f468 1f3ff 200d 2764 fe0f 200d 1f468 1f3fe",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, dark skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f468 1f3ff 200d 2764 fe0f 200d 1f468 1f3ff",
-    "name": "couple with heart: man"
+    "name": "couple with heart: man, man, dark skin tone"
   },
   {
     "codepoint": "1f469 200d 2764 fe0f 200d 1f469",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman"
   },
   {
     "codepoint": "1f469 1f3fb 200d 2764 fe0f 200d 1f469 1f3fb",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, light skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 2764 fe0f 200d 1f469 1f3fc",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, light skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 2764 fe0f 200d 1f469 1f3fd",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 2764 fe0f 200d 1f469 1f3fe",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fb 200d 2764 fe0f 200d 1f469 1f3ff",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 2764 fe0f 200d 1f469 1f3fb",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, medium-light skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 2764 fe0f 200d 1f469 1f3fc",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 2764 fe0f 200d 1f469 1f3fd",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, medium-light skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 2764 fe0f 200d 1f469 1f3fe",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, medium-light skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 2764 fe0f 200d 1f469 1f3ff",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, medium-light skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 2764 fe0f 200d 1f469 1f3fb",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, medium skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 2764 fe0f 200d 1f469 1f3fc",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, medium skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 2764 fe0f 200d 1f469 1f3fd",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 2764 fe0f 200d 1f469 1f3fe",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, medium skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 2764 fe0f 200d 1f469 1f3ff",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, medium skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 2764 fe0f 200d 1f469 1f3fb",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, medium-dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 2764 fe0f 200d 1f469 1f3fc",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, medium-dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 2764 fe0f 200d 1f469 1f3fd",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, medium-dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 2764 fe0f 200d 1f469 1f3fe",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 2764 fe0f 200d 1f469 1f3ff",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, medium-dark skin tone, dark skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 2764 fe0f 200d 1f469 1f3fb",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, dark skin tone, light skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 2764 fe0f 200d 1f469 1f3fc",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, dark skin tone, medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 2764 fe0f 200d 1f469 1f3fd",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, dark skin tone, medium skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 2764 fe0f 200d 1f469 1f3fe",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, dark skin tone, medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 2764 fe0f 200d 1f469 1f3ff",
-    "name": "couple with heart: woman"
+    "name": "couple with heart: woman, woman, dark skin tone"
   },
   {
     "codepoint": "1f46a",
@@ -9145,151 +9145,151 @@
   },
   {
     "codepoint": "1f468 200d 1f469 200d 1f466",
-    "name": "family: man"
+    "name": "family: man, woman, boy"
   },
   {
     "codepoint": "1f468 200d 1f469 200d 1f467",
-    "name": "family: man"
+    "name": "family: man, woman, girl"
   },
   {
     "codepoint": "1f468 200d 1f469 200d 1f467 200d 1f466",
-    "name": "family: man"
+    "name": "family: man, woman, girl, boy"
   },
   {
     "codepoint": "1f468 200d 1f469 200d 1f466 200d 1f466",
-    "name": "family: man"
+    "name": "family: man, woman, boy, boy"
   },
   {
     "codepoint": "1f468 200d 1f469 200d 1f467 200d 1f467",
-    "name": "family: man"
+    "name": "family: man, woman, girl, girl"
   },
   {
     "codepoint": "1f468 200d 1f468 200d 1f466",
-    "name": "family: man"
+    "name": "family: man, man, boy"
   },
   {
     "codepoint": "1f468 200d 1f468 200d 1f467",
-    "name": "family: man"
+    "name": "family: man, man, girl"
   },
   {
     "codepoint": "1f468 200d 1f468 200d 1f467 200d 1f466",
-    "name": "family: man"
+    "name": "family: man, man, girl, boy"
   },
   {
     "codepoint": "1f468 200d 1f468 200d 1f466 200d 1f466",
-    "name": "family: man"
+    "name": "family: man, man, boy, boy"
   },
   {
     "codepoint": "1f468 200d 1f468 200d 1f467 200d 1f467",
-    "name": "family: man"
+    "name": "family: man, man, girl, girl"
   },
   {
     "codepoint": "1f469 200d 1f469 200d 1f466",
-    "name": "family: woman"
+    "name": "family: woman, woman, boy"
   },
   {
     "codepoint": "1f469 200d 1f469 200d 1f467",
-    "name": "family: woman"
+    "name": "family: woman, woman, girl"
   },
   {
     "codepoint": "1f469 200d 1f469 200d 1f467 200d 1f466",
-    "name": "family: woman"
+    "name": "family: woman, woman, girl, boy"
   },
   {
     "codepoint": "1f469 200d 1f469 200d 1f466 200d 1f466",
-    "name": "family: woman"
+    "name": "family: woman, woman, boy, boy"
   },
   {
     "codepoint": "1f469 200d 1f469 200d 1f467 200d 1f467",
-    "name": "family: woman"
+    "name": "family: woman, woman, girl, girl"
   },
   {
     "codepoint": "1f468 200d 1f466",
-    "name": "family: man"
+    "name": "family: man, boy"
   },
   {
     "codepoint": "1f468 200d 1f466 200d 1f466",
-    "name": "family: man"
+    "name": "family: man, boy, boy"
   },
   {
     "codepoint": "1f468 200d 1f467",
-    "name": "family: man"
+    "name": "family: man, girl"
   },
   {
     "codepoint": "1f468 200d 1f467 200d 1f466",
-    "name": "family: man"
+    "name": "family: man, girl, boy"
   },
   {
     "codepoint": "1f468 200d 1f467 200d 1f467",
-    "name": "family: man"
+    "name": "family: man, girl, girl"
   },
   {
     "codepoint": "1f468 200d 1f384",
-    "name": "man with christmas tree"
+    "name": "santa claus"
   },
   {
     "codepoint": "1f468 1f3fb 200d 1f384",
-    "name": "man with christmas tree: light skin tone"
+    "name": "santa claus: light skin tone"
   },
   {
     "codepoint": "1f468 1f3fc 200d 1f384",
-    "name": "man with christmas tree: medium-light skin tone"
+    "name": "santa claus: medium-light skin tone"
   },
   {
     "codepoint": "1f468 1f3fd 200d 1f384",
-    "name": "man with christmas tree: medium skin tone"
+    "name": "santa claus: medium skin tone"
   },
   {
     "codepoint": "1f468 1f3fe 200d 1f384",
-    "name": "man with christmas tree: medium-dark skin tone"
+    "name": "santa claus: medium-dark skin tone"
   },
   {
     "codepoint": "1f468 1f3ff 200d 1f384",
-    "name": "man with christmas tree: dark skin tone"
+    "name": "santa claus: dark skin tone"
   },
   {
     "codepoint": "1f469 200d 1f466",
-    "name": "family: woman"
+    "name": "family: woman, boy"
   },
   {
     "codepoint": "1f469 200d 1f466 200d 1f466",
-    "name": "family: woman"
+    "name": "family: woman, boy, boy"
   },
   {
     "codepoint": "1f469 200d 1f467",
-    "name": "family: woman"
+    "name": "family: woman, girl"
   },
   {
     "codepoint": "1f469 200d 1f467 200d 1f466",
-    "name": "family: woman"
+    "name": "family: woman, girl, boy"
   },
   {
     "codepoint": "1f469 200d 1f467 200d 1f467",
-    "name": "family: woman"
+    "name": "family: woman, girl, girl"
   },
   {
     "codepoint": "1f469 200d 1f384",
-    "name": "woman with christmas tree"
+    "name": "mrs. claus"
   },
   {
     "codepoint": "1f469 1f3fb 200d 1f384",
-    "name": "woman with christmas tree: light skin tone"
+    "name": "mrs. claus: light skin tone"
   },
   {
     "codepoint": "1f469 1f3fc 200d 1f384",
-    "name": "woman with christmas tree: medium-light skin tone"
+    "name": "mrs. claus: medium-light skin tone"
   },
   {
     "codepoint": "1f469 1f3fd 200d 1f384",
-    "name": "woman with christmas tree: medium skin tone"
+    "name": "mrs. claus: medium skin tone"
   },
   {
     "codepoint": "1f469 1f3fe 200d 1f384",
-    "name": "woman with christmas tree: medium-dark skin tone"
+    "name": "mrs. claus: medium-dark skin tone"
   },
   {
     "codepoint": "1f469 1f3ff 200d 1f384",
-    "name": "woman with christmas tree: dark skin tone"
+    "name": "mrs. claus: dark skin tone"
   },
   {
     "codepoint": "1f5e3",
@@ -14525,7 +14525,7 @@
   },
   {
     "codepoint": "1f1f8 1f1ed",
-    "name": "flag: st. helena"
+    "name": "flag: st. helena, ascension & tristan da cunha"
   },
   {
     "codepoint": "1f1f8 1f1ee",
